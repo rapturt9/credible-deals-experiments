@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: offline checks (no model, no keys)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: 010127-credible-offers/src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: 010127-credible-offers/src/requirements.txt
+
+      - name: Install requirements
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Install package (pip install -e ., no dependency resolution)
+        run: pip install --no-deps -e .
+
+      - name: Verify editable install
+        run: python -c "import importlib.metadata as m; print('credible-deals-experiments', m.version('credible-deals-experiments'))"
+
+      - name: Run tests (no model calls, no keys)
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+          PYTHONHASHSEED: "0"
+        run: pytest -q
+
+      - name: Compile all Python files
+        run: python3 -m py_compile $(git ls-files '*.py')
+
+      - name: Show-work proof block regression check
+        run: python3 tools/check_show_work_blocks.py
+
+      - name: Pre-start gate (arms placeholder policy + public URLs)
+        run: python3 checks_prestart.py
+
+      - name: Public proof file check (arm-named public files answer and match)
+        run: python3 checks_public_proofs.py
+
+      - name: Dummy task build from made-up example cases (never real cases)
+        run: |
+          python3 harbor/build_tasks.py --cases tests/data/made_up_cases.jsonl --out "$RUNNER_TEMP/deals_tasks_dummy" --label "CI made-up example; not data" --dummy-made-up
+          python3 scripts/verify_tasks.py --tasks "$RUNNER_TEMP/deals_tasks_dummy" --arms arms/ARMS.json --cases tests/data/made_up_cases.jsonl --no-case-json
+
+      - name: launch.yml is the file the start command reads
+        run: cmp ../launch.yml harbor/job_full.yaml
+
+      - name: Small test experiment, only the checks
+        working-directory: 010127-credible-offers-test/src
+        run: bash run_test.sh --check
+
+      - name: Secret scan
+        run: python3 scripts/secret_scan.py

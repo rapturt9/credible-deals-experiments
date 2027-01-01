@@ -1,0 +1,15 @@
+# Preview job: one trial for each of the 30 wordings, NO MODEL ASKED, no cost.
+job_name: deals-preview-30-crypto-no-model-asked
+jobs_dir: harbor/preview_jobs7
+n_attempts: 1
+n_concurrent_trials: 10
+environment:
+  type: sail
+  delete: true
+  kwargs:
+    app_name: deals
+    max_lifetime_seconds: 3600
+agents:
+  - name: nop
+datasets:
+  - path: harbor/tasks_preview

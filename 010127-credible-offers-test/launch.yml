@@ -1,0 +1,14 @@
+# Small test of the whole path. Test, not data. 3 messages x 2 made-up cases = 6 answers.
+job_name: credible-offers-test
+jobs_dir: jobs
+n_attempts: 1
+n_concurrent_trials: 3
+environment:
+  import_path: folder_environment:FolderEnvironment
+  delete: true
+agents:
+  - name: deals-direct-ask
+    import_path: direct_ask_agent:DirectAskAgent
+    model_name: deepseek-ai/DeepSeek-V4.1-Flash-1017
+datasets:
+  - path: tasks

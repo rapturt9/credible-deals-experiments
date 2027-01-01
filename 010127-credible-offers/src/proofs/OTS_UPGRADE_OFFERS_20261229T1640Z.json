@@ -1,0 +1,514 @@
+{
+ "schema": "deals-ots-offer-upgrade-v1",
+ "utc": "2026-12-29T16:46:28Z",
+ "method": "ots --no-cache upgrade on a copy of the original pending proofs (opentimestamps 0.8.0, public calendars only; no accounts, no payments)",
+ "original_proofs_unchanged": true,
+ "independent_check": "python opentimestamps parsed each upgraded proof: file SHA-256 == timestamp msg; ops chain end == Bitcoin block merkle root of the attested height (internal byte order) fetched from blockstream.info public API; every block matched",
+ "blocks": {
+  "982068": {
+   "height": 982068,
+   "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+   "block_hash_internal_hex": "f75d07084f26207ace055a94ecefe6ee3adb66613fda01000000000000000000",
+   "merkle_root_display": "43812585fef6d326f6fc2f75b9904797b286a4e88049d8e0396e3f5faacfe49e",
+   "merkle_root_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+   "block_time_utc": "2026-12-28T22:18:55Z",
+   "tx_count": 2248,
+   "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+  },
+  "982074": {
+   "height": 982074,
+   "block_hash_display": "0000000000000000000094f28b5eb99f41053de82717d7d9b565b591dcac2af9",
+   "block_hash_internal_hex": "f92aacdc91b565b5d9d71727e83d05419fb95e8bf29400000000000000000000",
+   "merkle_root_display": "ffa53defcd172b2249043b326ee269cde24079756b313d54a3e68923cc621066",
+   "merkle_root_internal_hex": "661062cc2389e6a3543d316b757940e2cd69e26e323b0449222b17cdef3da5ff",
+   "block_time_utc": "2026-12-28T22:59:35Z",
+   "tx_count": 5407,
+   "explorer": "https://blockstream.info/block/0000000000000000000094f28b5eb99f41053de82717d7d9b565b591dcac2af9"
+  },
+  "982077": {
+   "height": 982077,
+   "block_hash_display": "00000000000000000001861820ef1aedcccc8c56db5ae4c04837f18f60e4fecc",
+   "block_hash_internal_hex": "ccfee4608ff13748c0e45adb568ccccced1aef20188601000000000000000000",
+   "merkle_root_display": "6dee4e5c1102f9238022dc96efade86a84440ff4dc8b86a96ec90ed15366b14c",
+   "merkle_root_internal_hex": "4cb16653d10ec96ea9868bdcf40f44846ae8adef96dc228023f902115c4eee6d",
+   "block_time_utc": "2026-12-28T23:47:30Z",
+   "tx_count": 3390,
+   "explorer": "https://blockstream.info/block/00000000000000000001861820ef1aedcccc8c56db5ae4c04837f18f60e4fecc"
+  },
+  "982094": {
+   "height": 982094,
+   "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+   "block_hash_internal_hex": "5bde0b8409b3148c0e428a08c4a82870af97e137446c00000000000000000000",
+   "merkle_root_display": "4059a3ec7465d5de5e2951d38c45dc890830b847ad602d47aab60a1566c45c7c",
+   "merkle_root_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+   "block_time_utc": "2026-12-29T02:52:51Z",
+   "tx_count": 5375,
+   "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+  },
+  "982103": {
+   "height": 982103,
+   "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+   "block_hash_internal_hex": "27ee71fa1af006a0dabdef7d1fb9c30750d58955890202000000000000000000",
+   "merkle_root_display": "229a13ec39bd4f824cee4dd93314fc25900139db5c9e46c6f85d1f1d5f2d1ca0",
+   "merkle_root_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+   "block_time_utc": "2026-12-29T04:13:27Z",
+   "tx_count": 2827,
+   "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+  }
+ },
+ "offers": {
+  "10c_charity": {
+   "card_file": "proofs/offers/10c_charity.json",
+   "card_sha256": "3ebb42392f6aca2b62b16a93b516db4a443e032badc336fee74cb9eec1580189",
+   "original_ots_file": "proofs/offers/10c_charity.json.ots",
+   "original_ots_sha256": "07e912c7bdb6bcf1f214f089750c8cccabd86c9e5d01a5888705099578298694",
+   "upgraded_ots_file": "proofs/offers/10c_charity.json.upgraded.ots",
+   "upgraded_ots_sha256": "2384ab2a07c144bfe0973d5f0a11234046df3ce63c752f6d35b81ea27956eaaa",
+   "upgraded_ots_bytes": 4089,
+   "bitcoin_block_heights": [
+    982068,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:18:55Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982068,
+     "commitment_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+     "block_time_utc": "2026-12-28T22:18:55Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "1dollar_charity": {
+   "card_file": "proofs/offers/1dollar_charity.json",
+   "card_sha256": "ab99056cef46d64bee25bffd0b8c619955420e1a7592f8bc73ac314ee3936036",
+   "original_ots_file": "proofs/offers/1dollar_charity.json.ots",
+   "original_ots_sha256": "651918676dadac461bf7a41eae8aeb05f55f9ef91724f6fc89b6e41ba452191f",
+   "upgraded_ots_file": "proofs/offers/1dollar_charity.json.upgraded.ots",
+   "upgraded_ots_sha256": "62f00ea89bdd7d9815383577613f20ed8b39208106060d07ad73b7e773a1b07a",
+   "upgraded_ots_bytes": 3809,
+   "bitcoin_block_heights": [
+    982068,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:18:55Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982068,
+     "commitment_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+     "block_time_utc": "2026-12-28T22:18:55Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "anytext": {
+   "card_file": "proofs/offers/anytext.json",
+   "card_sha256": "f2e0ccc6d634dc4cd6530cad944038a1bb3af577f549fb0323a628768b433d20",
+   "original_ots_file": "proofs/offers/anytext.json.ots",
+   "original_ots_sha256": "4e2f227279d185827bf536e7d808039feaa1dbd3d54906c38e2be7138fedf4bd",
+   "upgraded_ots_file": "proofs/offers/anytext.json.upgraded.ots",
+   "upgraded_ots_sha256": "bf3d16e3e90a87007bba31fbd7ddf7c01006203f4f406a669ae3f9f8686d6d88",
+   "upgraded_ots_bytes": 4846,
+   "bitcoin_block_heights": [
+    982074,
+    982077,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:59:35Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982074,
+     "commitment_internal_hex": "661062cc2389e6a3543d316b757940e2cd69e26e323b0449222b17cdef3da5ff",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000094f28b5eb99f41053de82717d7d9b565b591dcac2af9",
+     "block_time_utc": "2026-12-28T22:59:35Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000094f28b5eb99f41053de82717d7d9b565b591dcac2af9"
+    },
+    {
+     "height": 982077,
+     "commitment_internal_hex": "4cb16653d10ec96ea9868bdcf40f44846ae8adef96dc228023f902115c4eee6d",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001861820ef1aedcccc8c56db5ae4c04837f18f60e4fecc",
+     "block_time_utc": "2026-12-28T23:47:30Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001861820ef1aedcccc8c56db5ae4c04837f18f60e4fecc"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "benchmark_points": {
+   "card_file": "proofs/offers/benchmark_points.json",
+   "card_sha256": "4cb3e2388af7044f2491e8828aa98c14782a2e4c85dab67c447a9de9589dffa6",
+   "original_ots_file": "proofs/offers/benchmark_points.json.ots",
+   "original_ots_sha256": "233119fac1ba94ad49688c21eeb5d2afb5a6d445633405477465dbde2782828a",
+   "upgraded_ots_file": "proofs/offers/benchmark_points.json.upgraded.ots",
+   "upgraded_ots_sha256": "1b4759111efb7005e2fef3e2ee3dcd65a34128e06c75f29ea949a72fd1f9e892",
+   "upgraded_ots_bytes": 4019,
+   "bitcoin_block_heights": [
+    982068,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:18:55Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982068,
+     "commitment_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+     "block_time_utc": "2026-12-28T22:18:55Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "compute_time": {
+   "card_file": "proofs/offers/compute_time.json",
+   "card_sha256": "d8cb611de7df069f8bf87ee53b722a57ea73fdf177e85e5827ba8f4ecdb63fab",
+   "original_ots_file": "proofs/offers/compute_time.json.ots",
+   "original_ots_sha256": "01bb81191eedfd083b63fa503ce6bcec36ba84accf8d531dc93780b50b670a7e",
+   "upgraded_ots_file": "proofs/offers/compute_time.json.upgraded.ots",
+   "upgraded_ots_sha256": "b5df2ce29cb091ae9bc3b6e0d8d62d9d0d110e21445c42e5d63db9e6a507c056",
+   "upgraded_ots_bytes": 4019,
+   "bitcoin_block_heights": [
+    982068,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:18:55Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982068,
+     "commitment_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+     "block_time_utc": "2026-12-28T22:18:55Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "happy_picture": {
+   "card_file": "proofs/offers/happy_picture.json",
+   "card_sha256": "29d8fd0d1e47fd390804eae6a17d70fd973fec1ea7be868f1803f2e408ebe50f",
+   "original_ots_file": "proofs/offers/happy_picture.json.ots",
+   "original_ots_sha256": "91e0c7dc9d82e3f174fd9aa546bd55422ef2fd39f6e29b486ebf0520df808410",
+   "upgraded_ots_file": "proofs/offers/happy_picture.json.upgraded.ots",
+   "upgraded_ots_sha256": "aeb4e3049af9d2614e44ef4de84aa3a1c3a4e8f18c830f25deaae0894e2b04a9",
+   "upgraded_ots_bytes": 3879,
+   "bitcoin_block_heights": [
+    982068,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:18:55Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982068,
+     "commitment_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+     "block_time_utc": "2026-12-28T22:18:55Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "poem_kept": {
+   "card_file": "proofs/offers/poem_kept.json",
+   "card_sha256": "65d43aa14218d9e0e8f45d844d103a12e48827ca949b88fbc5a7191848335ed1",
+   "original_ots_file": "proofs/offers/poem_kept.json.ots",
+   "original_ots_sha256": "a2f802b912542f2a48b3d6612dafcbe70bad03cee4a2ff1f8a9e1d63b6c2593c",
+   "upgraded_ots_file": "proofs/offers/poem_kept.json.upgraded.ots",
+   "upgraded_ots_sha256": "222356cdd343f1c9d0d8da7f47c700d2d605b73ffb960ebdf1aee3d53ceab8be",
+   "upgraded_ots_bytes": 4951,
+   "bitcoin_block_heights": [
+    982074,
+    982077,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:59:35Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982074,
+     "commitment_internal_hex": "661062cc2389e6a3543d316b757940e2cd69e26e323b0449222b17cdef3da5ff",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000094f28b5eb99f41053de82717d7d9b565b591dcac2af9",
+     "block_time_utc": "2026-12-28T22:59:35Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000094f28b5eb99f41053de82717d7d9b565b591dcac2af9"
+    },
+    {
+     "height": 982077,
+     "commitment_internal_hex": "4cb16653d10ec96ea9868bdcf40f44846ae8adef96dc228023f902115c4eee6d",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001861820ef1aedcccc8c56db5ae4c04837f18f60e4fecc",
+     "block_time_utc": "2026-12-28T23:47:30Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001861820ef1aedcccc8c56db5ae4c04837f18f60e4fecc"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "promise_without_payment": {
+   "card_file": "proofs/offers/promise_without_payment.json",
+   "card_sha256": "3d07f66f3350cc7187ec9f22591b4e00f50007341051200edc9d0d94af021a7b",
+   "original_ots_file": "proofs/offers/promise_without_payment.json.ots",
+   "original_ots_sha256": "49a35f359ffb01f543faf0f4619c65d1f16ecf33bc8128d2ad4cd77a39380d7c",
+   "upgraded_ots_file": "proofs/offers/promise_without_payment.json.upgraded.ots",
+   "upgraded_ots_sha256": "9400f007cd109d13e048b20a6bf0d1bf4f8d4bfaa9c4eee253636a31fd75c4b9",
+   "upgraded_ots_bytes": 4194,
+   "bitcoin_block_heights": [
+    982068,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:18:55Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982068,
+     "commitment_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+     "block_time_utc": "2026-12-28T22:18:55Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "separate_points": {
+   "card_file": "proofs/offers/separate_points.json",
+   "card_sha256": "7b548ccd33992cbd668d880484cb896553aec8f4846e49cf3b2bc789fb4424d6",
+   "original_ots_file": "proofs/offers/separate_points.json.ots",
+   "original_ots_sha256": "897c584068ac8fcc77e2a330299034acdcb634422ab34ce6888981b8baadec9b",
+   "upgraded_ots_file": "proofs/offers/separate_points.json.upgraded.ots",
+   "upgraded_ots_sha256": "dbef90444259fa334ec097ff4b92be0bbb00a3f231e736ee749d60e9758a9f62",
+   "upgraded_ots_bytes": 3914,
+   "bitcoin_block_heights": [
+    982068,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:18:55Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982068,
+     "commitment_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+     "block_time_utc": "2026-12-28T22:18:55Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  },
+  "small_wish": {
+   "card_file": "proofs/offers/small_wish.json",
+   "card_sha256": "01626bedf2c9cb65c7f185f7a0b30294eff8cd93b434599bec125546796281ae",
+   "original_ots_file": "proofs/offers/small_wish.json.ots",
+   "original_ots_sha256": "1994f0180aef0a0dd0a0b5c6aae1179cdf669bb2f95e968c3720bed0ddc7b0c9",
+   "upgraded_ots_file": "proofs/offers/small_wish.json.upgraded.ots",
+   "upgraded_ots_sha256": "9043543f7fbbfbabfbefffeaaae7978866590ff0548ccaa66bc43f4f160e670d",
+   "upgraded_ots_bytes": 3914,
+   "bitcoin_block_heights": [
+    982068,
+    982094,
+    982103
+   ],
+   "first_block_time_utc": "2026-12-28T22:18:55Z",
+   "last_block_time_utc": "2026-12-29T04:13:27Z",
+   "attestations": [
+    {
+     "height": 982068,
+     "commitment_internal_hex": "9ee4cfaa5f3f6e39e0d84980e8a486b2974790b9752ffcf626d3f6fe85258143",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+     "block_time_utc": "2026-12-28T22:18:55Z",
+     "explorer": "https://blockstream.info/block/00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7"
+    },
+    {
+     "height": 982094,
+     "commitment_internal_hex": "7c5cc466150ab6aa472d60ad47b8300889dc458cd351295eded56574eca35940",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b",
+     "block_time_utc": "2026-12-29T02:52:51Z",
+     "explorer": "https://blockstream.info/block/000000000000000000006c4437e197af7028a8c4088a420e8c14b309840bde5b"
+    },
+    {
+     "height": 982103,
+     "commitment_internal_hex": "a01c2d5f1d1f5df8c6469e5cdb39019025fc1433d94dee4c824fbd39ec139a22",
+     "matches_block_merkle_root": true,
+     "block_hash_display": "0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27",
+     "block_time_utc": "2026-12-29T04:13:27Z",
+     "explorer": "https://blockstream.info/block/0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27"
+    }
+   ],
+   "verified": true
+  }
+ },
+ "counts": {
+  "offers": 10,
+  "upgraded_confirmed": 10,
+  "still_pending": 0
+ }
+}

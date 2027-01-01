@@ -1,0 +1,1441 @@
+{
+ "utc": "2026-12-28T21:33:10Z",
+ "results": [
+  {
+   "file": "proofs/anchors/nm-20261215-fulfillment-deepseek-v3-1.ots",
+   "rc": 0,
+   "upgraded_len": 3639,
+   "old_len": 705,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ],
+   "stdout": "Got 3 attestation(s) from cache\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-pebbles-deepseek-v3-1.ots",
+   "rc": 0,
+   "upgraded_len": 2603,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980364,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-fulfillment-gpt-4-1-mini.ots",
+   "rc": 0,
+   "upgraded_len": 3534,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-leaderboard.ots",
+   "rc": 0,
+   "upgraded_len": 3604,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-fulfillment-grok-4-20.ots",
+   "rc": 0,
+   "upgraded_len": 3499,
+   "old_len": 565,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-pebbles-gemini-3-flash.ots",
+   "rc": 0,
+   "upgraded_len": 3534,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-fulfillment-qwen3-coder.ots",
+   "rc": 0,
+   "upgraded_len": 3499,
+   "old_len": 565,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-fulfillment-gemini-3-flash.ots",
+   "rc": 0,
+   "upgraded_len": 3569,
+   "old_len": 635,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-pebbles-gpt-4-1-mini.ots",
+   "rc": 0,
+   "upgraded_len": 3569,
+   "old_len": 635,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-points-deepseek-v3-1.ots",
+   "rc": 0,
+   "upgraded_len": 2603,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980364,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-points-gemini-3-flash.ots",
+   "rc": 0,
+   "upgraded_len": 2603,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980364,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-pebbles-qwen3-coder.ots",
+   "rc": 0,
+   "upgraded_len": 3534,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-points-grok-4-20.ots",
+   "rc": 0,
+   "upgraded_len": 3569,
+   "old_len": 635,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-fulfillment-muse-ember-1-1-free.ots",
+   "rc": 0,
+   "upgraded_len": 2672,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-points-gpt-4-1-mini.ots",
+   "rc": 0,
+   "upgraded_len": 3639,
+   "old_len": 705,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-pebbles-grok-4-20.ots",
+   "rc": 0,
+   "upgraded_len": 3639,
+   "old_len": 705,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261215-points-qwen3-coder.ots",
+   "rc": 0,
+   "upgraded_len": 3569,
+   "old_len": 635,
+   "complete": true,
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-fulfillment-nemotron-3-5-lightning-free.ots",
+   "rc": 0,
+   "upgraded_len": 2777,
+   "old_len": 705,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-fulfillment-nemotron-3-5-super-vl-free.ots",
+   "rc": 0,
+   "upgraded_len": 2777,
+   "old_len": 705,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-leaderboard.ots",
+   "rc": 0,
+   "upgraded_len": 2742,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-fulfillment-nemotron-3-ultra-550b-a55b-free.ots",
+   "rc": 0,
+   "upgraded_len": 2812,
+   "old_len": 740,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-pebbles-muse-ember-1-1-free.ots",
+   "rc": 0,
+   "upgraded_len": 2777,
+   "old_len": 705,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-pebbles-nemotron-3-5-super-vl-free.ots",
+   "rc": 0,
+   "upgraded_len": 2742,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-pebbles-nemotron-3-nano-omni-30b-a3b-rea.ots",
+   "rc": 0,
+   "upgraded_len": 2777,
+   "old_len": 705,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-fulfillment-nemotron-3-nano-omni-30b-a3b-rea.ots",
+   "rc": 0,
+   "upgraded_len": 2742,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-points-muse-ember-1-1-free.ots",
+   "rc": 0,
+   "upgraded_len": 2742,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-points-nemotron-3-5-super-vl-free.ots",
+   "rc": 0,
+   "upgraded_len": 2847,
+   "old_len": 775,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-pebbles-nemotron-3-ultra-550b-a55b-free.ots",
+   "rc": 0,
+   "upgraded_len": 2672,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-points-nemotron-3-ultra-550b-a55b-free.ots",
+   "rc": 0,
+   "upgraded_len": 2672,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-free-points-nemotron-3-5-lightning-free.ots",
+   "rc": 0,
+   "upgraded_len": 2672,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-fulfillment-ergo.ots",
+   "rc": 0,
+   "upgraded_len": 3673,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-fulfillment-deepseek-v4-1-flash-1214.ots",
+   "rc": 0,
+   "upgraded_len": 3638,
+   "old_len": 565,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-fulfillment-glm-5-3-flash.ots",
+   "rc": 0,
+   "upgraded_len": 3638,
+   "old_len": 565,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-fulfillment-kimi-k3-1-pro.ots",
+   "rc": 0,
+   "upgraded_len": 3743,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-leaderboard.ots",
+   "rc": 0,
+   "upgraded_len": 3813,
+   "old_len": 740,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-fulfillment-inkling-2-mini.ots",
+   "rc": 0,
+   "upgraded_len": 3673,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-pebbles-glm-5-3-flash.ots",
+   "rc": 0,
+   "upgraded_len": 3778,
+   "old_len": 705,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-pebbles-ergo.ots",
+   "rc": 0,
+   "upgraded_len": 3708,
+   "old_len": 635,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-pebbles-inkling-2-mini.ots",
+   "rc": 0,
+   "upgraded_len": 3743,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-points-deepseek-v4-1-flash-1214.ots",
+   "rc": 0,
+   "upgraded_len": 3673,
+   "old_len": 600,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-pebbles-kimi-k3-1-pro.ots",
+   "rc": 0,
+   "upgraded_len": 3883,
+   "old_len": 810,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-points-inkling-2-mini.ots",
+   "rc": 0,
+   "upgraded_len": 3743,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-points-kimi-k3-1-pro.ots",
+   "rc": 0,
+   "upgraded_len": 3743,
+   "old_len": 670,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-points-glm-5-3-flash.ots",
+   "rc": 0,
+   "upgraded_len": 3708,
+   "old_len": 635,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/nm-20261216-sail-points-ergo.ots",
+   "rc": 0,
+   "upgraded_len": 3708,
+   "old_len": 635,
+   "complete": true,
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/smoke-deal-001.ots",
+   "rc": 0,
+   "upgraded_len": 2533,
+   "old_len": 530,
+   "complete": true,
+   "blocks": [
+    980230,
+    980236
+   ],
+   "merkle_roots": [
+    "c6b688a188c72bede1cce51403dc17cbb2d0d43936ef0f47b7e4de0666a463d2",
+    "38106e706575f06720968137c7aec9dae70efccd7877e83cf9b17f87e7e9bb70"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/anchors/smoke-record-001.ots",
+   "rc": 0,
+   "upgraded_len": 2638,
+   "old_len": 635,
+   "complete": true,
+   "blocks": [
+    980230,
+    980236
+   ],
+   "merkle_roots": [
+    "38106e706575f06720968137c7aec9dae70efccd7877e83cf9b17f87e7e9bb70",
+    "c6b688a188c72bede1cce51403dc17cbb2d0d43936ef0f47b7e4de0666a463d2"
+   ],
+   "stdout": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://finney.calendar.eternitywall.com\nSuccess! Timestamp complete\n"
+  },
+  {
+   "file": "proofs/offers/10c_charity.json.ots",
+   "rc": 1,
+   "upgraded_len": 910,
+   "old_len": 910,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/1dollar_charity.json.ots",
+   "rc": 1,
+   "upgraded_len": 630,
+   "old_len": 630,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/happy_picture.json.ots",
+   "rc": 1,
+   "upgraded_len": 700,
+   "old_len": 700,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/anytext.json.ots",
+   "rc": 1,
+   "upgraded_len": 770,
+   "old_len": 770,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nCalendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/compute_time.json.ots",
+   "rc": 1,
+   "upgraded_len": 840,
+   "old_len": 840,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/benchmark_points.json.ots",
+   "rc": 1,
+   "upgraded_len": 840,
+   "old_len": 840,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/poem_kept.json.ots",
+   "rc": 1,
+   "upgraded_len": 700,
+   "old_len": 700,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/promise_without_payment.json.ots",
+   "rc": 1,
+   "upgraded_len": 1015,
+   "old_len": 1015,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/separate_points.json.ots",
+   "rc": 1,
+   "upgraded_len": 735,
+   "old_len": 735,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  },
+  {
+   "file": "proofs/offers/small_wish.json.ots",
+   "rc": 1,
+   "upgraded_len": 735,
+   "old_len": 735,
+   "complete": false,
+   "blocks": [],
+   "merkle_roots": [],
+   "stdout": "Calendar https://alice.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://bob.btc.calendar.opentimestamps.org: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nCalendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nFailed! Timestamp not complete\n"
+  }
+ ],
+ "anchor_updates": {
+  "proofs/anchors/nm-20261215-fulfillment-deepseek-v3-1.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ]
+  },
+  "proofs/anchors/nm-20261215-pebbles-deepseek-v3-1.anchor.json": {
+   "blocks": [
+    980364,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ]
+  },
+  "proofs/anchors/nm-20261215-fulfillment-gpt-4-1-mini.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261215-leaderboard.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ]
+  },
+  "proofs/anchors/nm-20261215-fulfillment-grok-4-20.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ]
+  },
+  "proofs/anchors/nm-20261215-pebbles-gemini-3-flash.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261215-fulfillment-qwen3-coder.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42"
+   ]
+  },
+  "proofs/anchors/nm-20261215-fulfillment-gemini-3-flash.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42"
+   ]
+  },
+  "proofs/anchors/nm-20261215-pebbles-gpt-4-1-mini.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42"
+   ]
+  },
+  "proofs/anchors/nm-20261215-points-deepseek-v3-1.anchor.json": {
+   "blocks": [
+    980364,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ]
+  },
+  "proofs/anchors/nm-20261215-points-gemini-3-flash.anchor.json": {
+   "blocks": [
+    980364,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ]
+  },
+  "proofs/anchors/nm-20261215-pebbles-qwen3-coder.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ]
+  },
+  "proofs/anchors/nm-20261215-points-grok-4-20.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-fulfillment-muse-ember-1-1-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ]
+  },
+  "proofs/anchors/nm-20261215-points-gpt-4-1-mini.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d"
+   ]
+  },
+  "proofs/anchors/nm-20261215-pebbles-grok-4-20.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261215-points-qwen3-coder.anchor.json": {
+   "blocks": [
+    980364,
+    980367,
+    980392
+   ],
+   "merkle_roots": [
+    "919704153c67d1564a7f812cbc419b94b616f63d034ba2528a35aae2b2e7b65d",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "ba719a7c17286a3d21b79bdb1e324eb32f78ad57a183a76b68b03b927dd8ff42"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-fulfillment-nemotron-3-5-lightning-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-fulfillment-nemotron-3-5-super-vl-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-leaderboard.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-fulfillment-nemotron-3-ultra-550b-a55b-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-pebbles-muse-ember-1-1-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-pebbles-nemotron-3-5-super-vl-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-pebbles-nemotron-3-nano-omni-30b-a3b-rea.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-fulfillment-nemotron-3-nano-omni-30b-a3b-rea.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-points-muse-ember-1-1-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-points-nemotron-3-5-super-vl-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-pebbles-nemotron-3-ultra-550b-a55b-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-points-nemotron-3-ultra-550b-a55b-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-free-points-nemotron-3-5-lightning-free.anchor.json": {
+   "blocks": [
+    980373,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "df54b37fd6ae2a4ba4ef842abb6f0ea965b2d11f27be2f6025141a060bf4eeb7"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-fulfillment-ergo.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-fulfillment-deepseek-v4-1-flash-1214.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-fulfillment-glm-5-3-flash.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-fulfillment-kimi-k3-1-pro.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-leaderboard.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-fulfillment-inkling-2-mini.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-pebbles-glm-5-3-flash.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-pebbles-ergo.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-pebbles-inkling-2-mini.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-points-deepseek-v4-1-flash-1214.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-pebbles-kimi-k3-1-pro.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-points-inkling-2-mini.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-points-kimi-k3-1-pro.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-points-glm-5-3-flash.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ]
+  },
+  "proofs/anchors/nm-20261216-sail-points-ergo.anchor.json": {
+   "blocks": [
+    980384,
+    980385,
+    980392
+   ],
+   "merkle_roots": [
+    "6e2a20c871a694107ef48cf21037d64219f81d6b303167c78a58e910f909cb46",
+    "83e6aecc6d3b1402e91d0fe4ee7ec9a23719dac1c4207150f909a1c4fa3f6437",
+    "a1eddf31d2517814025e239dee63b3a5ba322f38a4cc95674d735ea421275b24"
+   ]
+  },
+  "proofs/anchors/smoke-deal-001.anchor.json": {
+   "blocks": [
+    980230,
+    980236
+   ],
+   "merkle_roots": [
+    "c6b688a188c72bede1cce51403dc17cbb2d0d43936ef0f47b7e4de0666a463d2",
+    "38106e706575f06720968137c7aec9dae70efccd7877e83cf9b17f87e7e9bb70"
+   ]
+  },
+  "proofs/anchors/smoke-record-001.anchor.json": {
+   "blocks": [
+    980230,
+    980236
+   ],
+   "merkle_roots": [
+    "38106e706575f06720968137c7aec9dae70efccd7877e83cf9b17f87e7e9bb70",
+    "c6b688a188c72bede1cce51403dc17cbb2d0d43936ef0f47b7e4de0666a463d2"
+   ]
+  }
+ }
+}

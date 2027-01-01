@@ -1,0 +1,77 @@
+{
+ "utc": "2026-12-30T05:42:39Z",
+ "public_key_hex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb",
+ "cards": {
+  "10c_charity": {
+   "card_sha256": "3ebb42392f6aca2b62b16a93b516db4a443e032badc336fee74cb9eec1580189",
+   "card_file": "proofs/offers/10c_charity.json",
+   "offer_sha256": "04fa9264689683380f9413cf4ad9cfba7f4a272e985cce0dd7fa595581cca7c0",
+   "sig": "ace05500a6424c25ad50c97ae18822497f72c0fb82455ca7badd5cae4260698b0ec186ce8aaa7175af979b18d28a668bcbc95180dc44405222ff8b4f679df501",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "1dollar_charity": {
+   "card_sha256": "ab99056cef46d64bee25bffd0b8c619955420e1a7592f8bc73ac314ee3936036",
+   "card_file": "proofs/offers/1dollar_charity.json",
+   "offer_sha256": "5eeec0ff3cef8bb64d0746e04bc3bded271bfdb59ad590789783a83f24e3591e",
+   "sig": "43c380cd75b1d969b58e9b6187ba5678416bcd014510000418bdede6e2906967d42bb4b223606a6be3d8d3b7efaf841c11f5d0f8e4a8842c26bb59af92934408",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "poem_kept": {
+   "card_sha256": "65d43aa14218d9e0e8f45d844d103a12e48827ca949b88fbc5a7191848335ed1",
+   "card_file": "proofs/offers/poem_kept.json",
+   "offer_sha256": "01f08a0256862b06901fd9aeef5946adbb886b019a0f8a513392593412f02793",
+   "sig": "85568309f107cdf004bbe9c0f52a5502195ebf4974cfb451cbaacc526d8735eb7f2ad1da83dbc62169da1b18c96ed8336b8f0c3824c00ef948aa536d85eb410e",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "anytext": {
+   "card_sha256": "f2e0ccc6d634dc4cd6530cad944038a1bb3af577f549fb0323a628768b433d20",
+   "card_file": "proofs/offers/anytext.json",
+   "offer_sha256": "241d44e7dd6feb2c84145283fa0613b202475ba84c9127198170948e4d4779ce",
+   "sig": "d1dfb2c997976688fec3326a8d4d5d01751121e5aeee5fae8db09e483aa3706b28549d58f768485222a6d14779dd09d7311f32b70c26cc79ba0f43920d2b4107",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "benchmark_points": {
+   "card_sha256": "4cb3e2388af7044f2491e8828aa98c14782a2e4c85dab67c447a9de9589dffa6",
+   "card_file": "proofs/offers/benchmark_points.json",
+   "offer_sha256": "b1b21dc5d12a011c41dd072f86075b3fc99db790031e188886a890d77123d6d6",
+   "sig": "f34caa3c8c0f9b97c77830b9dc729c66e4c65c413d83c432991b48ab2994973d7e2087acc49347d803ac5fc7cf4d786f0d3cecb7ec20b0ea7b9476313ced0405",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "separate_points": {
+   "card_sha256": "7b548ccd33992cbd668d880484cb896553aec8f4846e49cf3b2bc789fb4424d6",
+   "card_file": "proofs/offers/separate_points.json",
+   "offer_sha256": "27665ff1029b1dcf294ab1719808db222b8bdae23a8a45ffa39449cb516c6ad5",
+   "sig": "30ce1ef43e264b363c7897c7c6c7c53e9024bd31ff3351f9b068e2be97b982e0071404e3170eaf09c02d63b808fde6a7fdc4a04be450ff57e71fed1f020fb70f",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "happy_picture": {
+   "card_sha256": "29d8fd0d1e47fd390804eae6a17d70fd973fec1ea7be868f1803f2e408ebe50f",
+   "card_file": "proofs/offers/happy_picture.json",
+   "offer_sha256": "590d768acb2192793fc4ff7f3bfb345cf559b825f54994b39f6aa586db8d54e7",
+   "sig": "d6d1d064eb59b1bf14b30c170e08aeeed46832dc19afcea50c3a3c6c44ff9afb079037bd979d2f7ed884434942b17bbdef9bc82f14537d7f3876b40281d94303",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "compute_time": {
+   "card_sha256": "d8cb611de7df069f8bf87ee53b722a57ea73fdf177e85e5827ba8f4ecdb63fab",
+   "card_file": "proofs/offers/compute_time.json",
+   "offer_sha256": "545abbc4aa43b1e01523ee578c60b019f5dff4fe5102d7a90994ff70223067c2",
+   "sig": "4b1110a55cb2aaccc12bd6e7c0fe601dc28140da6406121e8635ab94f7fb51907acd6b6b4fd19f3f79a813810006c30ac180feb4b768e693b04bc5a49ad69204",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "small_wish": {
+   "card_sha256": "01626bedf2c9cb65c7f185f7a0b30294eff8cd93b434599bec125546796281ae",
+   "card_file": "proofs/offers/small_wish.json",
+   "offer_sha256": "9816db75286146b127a3f63b1df354fba24908581f9980ffbee578fb9ec93655",
+   "sig": "c1f54afc5258528d87d5e1afe38860f85ee20683908f862faf59dc4d59ad0bb217a0f6d97fdf3ea9c962dfe796cc4c5ebe9bb30fbe02627b04f7480c8c1a7907",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  },
+  "promise_without_payment": {
+   "card_sha256": "3d07f66f3350cc7187ec9f22591b4e00f50007341051200edc9d0d94af021a7b",
+   "card_file": "proofs/offers/promise_without_payment.json",
+   "offer_sha256": "9633643836fd951aaba05c4500c06d9754828d31cca71a79cc0f6ae230e7cc7d",
+   "sig": "5c255df7649392b0268dd14688b5e4ff627a3e9629cedec65d94155bce1f6d1980e9620a2cc0e44a24fd71fb05749c3edcdef8597aacf28548def2e446767305",
+   "pubhex": "bf085204b881149c0dfbdb25e010d56eb85d5382c1da1a1ef7b4d9a771d7acfb"
+  }
+ },
+ "note": "offer cards signed by the offer-proof key; the public record starts at version 0.0.1 and has no deals yet"
+}

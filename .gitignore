@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+harbor/tasks_full/
+harbor/tasks_preview*/
+harbor/tasks_rehearsal/
+harbor/tasks_test/
+harbor/jobs/
+harbor/preview_jobs*/
+evaluations/tasks/
+examples/demo_out/
+runs/
+report_dummy/output/
+SMOKE_RUN/
+TEST_PASS/
+HARBOR_SMOKE/

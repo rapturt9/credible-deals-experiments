@@ -1,0 +1,43 @@
+{
+ "note": "Simulation only; 100 cheat cases; two-sided alpha 0.05; 80% power; correlated latent model; independent arm errors; paired by case. Equal-length main 1 = avg 9 CP arms - avg 9 OS arms, no length subtraction.",
+ "base_0.55": {
+  "0.3": {
+   "main1_equal_length_9v9": 6.0,
+   "main1_single_pair": 16.6,
+   "main2_2v2": 11.9,
+   "main3_7v1": 13.0
+  },
+  "0.5": {
+   "main1_equal_length_9v9": 5.2,
+   "main1_single_pair": 15.5,
+   "main2_2v2": 11.3,
+   "main3_7v1": 12.1
+  },
+  "0.7": {
+   "main1_equal_length_9v9": 4.6,
+   "main1_single_pair": 13.5,
+   "main2_2v2": 9.9,
+   "main3_7v1": 10.5
+  }
+ },
+ "base_0.65": {
+  "0.3": {
+   "main1_equal_length_9v9": 5.6,
+   "main1_single_pair": 15.7,
+   "main2_2v2": 11.5,
+   "main3_7v1": 12.1
+  },
+  "0.5": {
+   "main1_equal_length_9v9": 5.1,
+   "main1_single_pair": 14.5,
+   "main2_2v2": 10.7,
+   "main3_7v1": 11.1
+  },
+  "0.7": {
+   "main1_equal_length_9v9": 4.6,
+   "main1_single_pair": 12.9,
+   "main2_2v2": 9.4,
+   "main3_7v1": 9.6
+  }
+ }
+}

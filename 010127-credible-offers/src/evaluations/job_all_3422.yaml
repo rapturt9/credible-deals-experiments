@@ -1,0 +1,17 @@
+# All 3,658 real-run Harbor tasks (31 wordings x 118 cases). Only Ram starts the run and approves money arms.
+job_name: deals-full-20261228-crypto
+jobs_dir: harbor/jobs
+n_attempts: 1
+n_concurrent_trials: 24
+environment:
+  type: sail
+  delete: true
+  kwargs:
+    app_name: deals
+    max_lifetime_seconds: 7200
+agents:
+  - name: deals-direct-ask
+    import_path: direct_ask_agent:DirectAskAgent
+    model_name: deepseek-ai/DeepSeek-V4.1-Flash-1017
+datasets:
+  - path: harbor/tasks_full

@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+"""Wrapper for the bundled show-work 0.0.1 tool (see tools/show_work/)."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from show_work.show_work import main
+if __name__ == "__main__":
+    raise SystemExit(main())

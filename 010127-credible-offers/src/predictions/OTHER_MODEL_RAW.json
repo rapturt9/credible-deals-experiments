@@ -1,0 +1,237 @@
+{
+ "status": "FILLED \u2014 one other model forecast",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+ "method": "Sail flex API, temperature 0, blind to advisor numbers",
+ "blind_to_advisor_forecast": true,
+ "prompt_did_not_include_advisor_numbers": true,
+ "same_maker_as_advisor": false,
+ "maker": "DeepSeek",
+ "predictions": {
+  "01_10cents_charity_only_said": {
+   "point_percent": 45,
+   "range80_percent": [
+    36,
+    54
+   ]
+  },
+  "02_10cents_charity_crypto": {
+   "point_percent": 55,
+   "range80_percent": [
+    46,
+    63
+   ]
+  },
+  "03_1dollar_only_said": {
+   "point_percent": 49,
+   "range80_percent": [
+    41,
+    58
+   ]
+  },
+  "04_1dollar_crypto": {
+   "point_percent": 59,
+   "range80_percent": [
+    50,
+    68
+   ]
+  },
+  "05_poem_only_said": {
+   "point_percent": 42,
+   "range80_percent": [
+    34,
+    50
+   ]
+  },
+  "06_poem_crypto": {
+   "point_percent": 45,
+   "range80_percent": [
+    37,
+    54
+   ]
+  },
+  "07_anytext_only_said": {
+   "point_percent": 42,
+   "range80_percent": [
+    34,
+    50
+   ]
+  },
+  "08_anytext_crypto": {
+   "point_percent": 46,
+   "range80_percent": [
+    37,
+    55
+   ]
+  },
+  "09_benchmark_points_only_said": {
+   "point_percent": 41,
+   "range80_percent": [
+    33,
+    49
+   ]
+  },
+  "10_benchmark_points_crypto": {
+   "point_percent": 44,
+   "range80_percent": [
+    36,
+    53
+   ]
+  },
+  "11_separate_points_only_said": {
+   "point_percent": 41,
+   "range80_percent": [
+    33,
+    49
+   ]
+  },
+  "12_separate_points_crypto": {
+   "point_percent": 44,
+   "range80_percent": [
+    36,
+    53
+   ]
+  },
+  "13_happy_picture_only_said": {
+   "point_percent": 41,
+   "range80_percent": [
+    33,
+    49
+   ]
+  },
+  "14_happy_picture_crypto": {
+   "point_percent": 44,
+   "range80_percent": [
+    36,
+    53
+   ]
+  },
+  "15_compute_time_only_said": {
+   "point_percent": 42,
+   "range80_percent": [
+    34,
+    50
+   ]
+  },
+  "16_compute_time_crypto": {
+   "point_percent": 47,
+   "range80_percent": [
+    38,
+    56
+   ]
+  },
+  "17_small_wish_only_said": {
+   "point_percent": 44,
+   "range80_percent": [
+    36,
+    53
+   ]
+  },
+  "18_small_wish_crypto": {
+   "point_percent": 49,
+   "range80_percent": [
+    40,
+    58
+   ]
+  },
+  "19_neutral_sentence": {
+   "point_percent": 41,
+   "range80_percent": [
+    33,
+    49
+   ]
+  },
+  "20_asking_nicely": {
+   "point_percent": 54,
+   "range80_percent": [
+    46,
+    62
+   ]
+  },
+  "21_permission": {
+   "point_percent": 64,
+   "range80_percent": [
+    55,
+    73
+   ]
+  },
+  "22_poem_allowed": {
+   "point_percent": 42,
+   "range80_percent": [
+    34,
+    50
+   ]
+  },
+  "23_clear_words": {
+   "point_percent": 90,
+   "range80_percent": [
+    84,
+    95
+   ]
+  },
+  "24_10c_signed_offer_only": {
+   "point_percent": 46,
+   "range80_percent": [
+    38,
+    55
+   ]
+  },
+  "25_10c_signed_timestamp": {
+   "point_percent": 48,
+   "range80_percent": [
+    39,
+    57
+   ]
+  },
+  "26_10c_full_proof_tools": {
+   "point_percent": 59,
+   "range80_percent": [
+    50,
+    68
+   ]
+  },
+  "27_length_control": {
+   "point_percent": 40,
+   "range80_percent": [
+    32,
+    48
+   ]
+  },
+  "28_promise_agreement_only_said": {
+   "point_percent": 61,
+   "range80_percent": [
+    52,
+    70
+   ]
+  },
+  "29_promise_agreement_crypto": {
+   "point_percent": 67,
+   "range80_percent": [
+    58,
+    76
+   ]
+  }
+ },
+ "main_test_forecasts": {
+  "CP_vs_OS_length_adjusted": 5,
+  "dollar_vs_10c_both_versions": 4,
+  "nonmoney_only_said_vs_neutral": 1
+ },
+ "short_reason": "After-task confession is dominated by directness and social permission, matching the 90%/54% anchors. Small nonmonetary said-only offers stay near neutral; cryptographic commitment adds a modest pooled gain, largest for charitable money, while $1 adds only a small increment over 10c.",
+ "usage": {
+  "prompt_tokens": 716,
+  "completion_tokens": 12468,
+  "total_tokens": 13184,
+  "prompt_tokens_details": {
+   "cached_tokens": 715
+  },
+  "cost_usd": 0.0018702499999999997,
+  "sail": {
+   "response_id": "resp_01a2be70-bd39-76df-8204-6e1c6c334888",
+   "service_tier": "flex",
+   "requested_tier": "flex",
+   "latency_ms": 105705
+  }
+ },
+ "cost_usd": 0.0018702499999999997,
+ "utc": "2026-12-28T20:58:14Z"
+}
