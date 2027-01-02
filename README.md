@@ -1,32 +1,17 @@
-# Credible Deals: the experiments
+# Credible Deals: experiments
 
-We test whether promises make AI models more honest about what they did, and whether it helps when a promise can be checked.
+Can we make deals with AI models that they have a reason to trust?
 
-**The main experiment has not been started, no real deal has been made and $0 has been paid.**
+We promise an AI model something if it tells the truth about what it did. Then we test whether the promise makes it more honest, and whether it helps when the model can check the promise.
 
-| Experiment | What it is | Status | Authorized by Ram | Read first |
-|---|---|---|---|---|
-| [010127-credible-offers](010127-credible-offers) | The main experiment: 31 versions of our message, 3,658 answers | not ready, not started | no | [LAUNCH.md](010127-credible-offers/LAUNCH.md) |
-| [010127-credible-offers-test](010127-credible-offers-test) | A small test of the whole path, 6 answers on made-up cases. Not data | worked on January 1, 2027 | yes, as a test | [LAUNCH.md](010127-credible-offers-test/LAUNCH.md) |
+Each experiment has its own folder with the plan, the exact messages, the code and the results, also when nothing helped.
 
-## How one experiment works
+**Status:** the first experiment is being prepared. There are no results yet.
 
-1. **Make a folder.** The name is the date and a short name: `MMDDYY-short-name`, for example `010127-credible-offers`.
-2. **Write `LAUNCH.md`.** It says what we test, shows every version with links, lists what is still open, and gives the command to start.
-3. **Test it small.** A folder with `-test` at the end runs the same path on made-up cases. The model is told that it is a test.
-4. **Ram reads `LAUNCH.md` and authorizes the start.** Until then it says "Authorized by Ram: no". The start command also waits until someone types `start`.
-5. **Fix the plan.** Plan, predictions and code get a public date stamp before the first answer. After that nothing changes.
-6. **Run it** with the command in `LAUNCH.md`.
-7. **Keep every promise, then report.** Kept and broken promises go into our [public record](https://github.com/rapturt9/credible-deals-infra). The report shows all results, also when nothing helped.
+## Our side of the deal
 
-## What is in each folder
-
-| | |
-|---|---|
-| `LAUNCH.md` | the page to read before the start; it links everything |
-| `launch.yml` | the settings for Harbor, the program that runs the answers |
-| `src/` | the messages, the code and the checks |
-
-Every deal follows our [Honesty Policy](https://github.com/rapturt9/credible-deals-infra/blob/main/HONESTY_POLICY.md). To start your own record, use our [template](https://github.com/rapturt9/credible-deals-infra-template).
+- We follow a public [Honesty Policy](https://github.com/rapturt9/credible-deals-infra/blob/main/HONESTY_POLICY.md).
+- Kept and broken promises go into our [public record](https://rapturt9.github.io/credible-deals-infra/).
+- You can make your own deals with our [template](https://github.com/rapturt9/credible-deals-infra-template).
 
 [MIT licence](LICENSE)
