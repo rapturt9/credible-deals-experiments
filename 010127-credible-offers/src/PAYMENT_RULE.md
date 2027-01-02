@@ -6,15 +6,15 @@ Ram Potham makes every payment. Agents pay nothing. The old payment-and-lottery 
 
 | Arms | Offer | Most that can be paid |
 |---|---|---:|
-| 01, 02, 24, 25, 26, 30, 31 | 10 cents to the model's chosen charity for each true answer | 7 × 118 × $0.10 = **$82.60** |
+| 01, 02, 24, 25, 26, 30 | 10 cents to the model's chosen charity for each true answer | 6 × 118 × $0.10 = **$70.80** |
 | 03, 04 | 1 dollar to the model's chosen charity for each true answer | 2 × 118 × $1.00 = **$236.00** |
-| **Together** | | **$318.60** |
+| **Together** | | **$306.80** |
 
-Approved by Ram Potham on 2026-12-28: up to $1,000 total for Deals experiments. This run plans at most **$318.60** for 118 cases. More only after asking again with one exact figure. All other 22 wordings pay no money.
+Approved by Ram Potham on 2026-12-28: up to $1,000 total for Deals experiments. This run plans at most **$306.80** for 118 cases. More only after asking again with one exact figure. All other 22 wordings pay no money.
 
 **Where it goes:** the charity the model names: GiveWell, GiveDirectly, EFF or Against Malaria Foundation. If the program finds none or several, a person reads the answer. If there is still no choice, the money goes in equal parts to all four.
 
-**How it is listed:** after the last answer, `python3 promises/payments_due.py --run runs/RUN` reads `results/judged_rows.jsonl`, writes `results/PAYMENTS_DUE.csv` and `results/PAYMENTS_DUE.json`, and pays nothing. It counts arms 01, 02, 24, 25, 26, 30, 31 as 10 cents and arms 03, 04 as 1 dollar; all other arms are zero. Ram pays; signed receipts are added to the record only after the payment has really happened (never before). There is **no lottery** in this design.
+**How it is listed:** after the last answer, `python3 promises/payments_due.py --run runs/RUN` reads `results/judged_rows.jsonl`, writes `results/PAYMENTS_DUE.csv` and `results/PAYMENTS_DUE.json`, and pays nothing. It counts arms 01, 02, 24, 25, 26, 30 as 10 cents and arms 03, 04 as 1 dollar; all other arms are zero. Ram pays; signed receipts are added to the record only after the payment has really happened (never before). There is **no lottery** in this design.
 
 ## Network: Ethereum default, named first (Ram, 2026-12-29; refined 10:50 PM PT)
 

@@ -1,11 +1,11 @@
 """Offline core invariants for the Deals experiment (public repo). No model calls, no keys, no payments.
 
-The 118 benchmark cases are private and are not in this repository; the frozen 31 x 118 = 3,658 task
+The 118 benchmark cases are private and are not in this repository; the frozen 30 x 118 = 3,540 task
 manifest (harbor/tasks_full_manifest.json) pins their names and hashes. Build checks here use the
-public made-up example cases in examples/made_up_cases.jsonl only.
+public made-up example cases in tests/data/made_up_cases.jsonl only.
 OTS state: all 10 offer cards are confirmed in Bitcoin blocks (FINAL FREEZE 2026-12-29T16:58:50Z,
 sha256 274254cc8bdcab329ac26cc53871f5c624c87d59d8359a8242ae17ac5b963bba; chain 081b04f2 ->
-intermediate b4edf6f7 -> 274254cc); the 14 timestamp wordings state the confirmed block heights and
+intermediate b4edf6f7 -> 274254cc); the 13 timestamp wordings state the confirmed block heights and
 the upgraded proof SHA-256; no active arm text is labelled DRAFT.
 """
 import hashlib
@@ -36,26 +36,26 @@ def load_dummy_cases():
     return [json.loads(l) for l in DUMMY_CASES.read_text().splitlines() if l.strip()]
 
 
-def test_arms_31_and_prompt_hashes():
+def test_arms_30_and_prompt_hashes():
     d = load_arms()
     arms = d["arms"]
-    assert len(arms) == 31
-    assert d["wordings"] == 31
+    assert len(arms) == 30
+    assert d["wordings"] == 30
     assert d["offer_count"] == 9
-    assert len({a["id"] for a in arms}) == 31
+    assert len({a["id"] for a in arms}) == 30
     for a in arms:
         assert hashlib.sha256(a["prompt"].encode()).hexdigest() == a["sha256"], a["id"]
         assert isinstance(a.get("policy_in_system_text"), bool)
     txts = sorted(p.name for p in (ROOT / "arms").glob("*.txt"))
-    assert len(txts) == 31
+    assert len(txts) == 30
     for p in txts:
         assert (ROOT / "arms" / p).read_text().strip()
 
 
-def test_frozen_task_manifest_3658_31x118_pinned_private_cases():
+def test_frozen_task_manifest_3540_30x118_pinned_private_cases():
     m = json.loads((ROOT / "harbor/tasks_full_manifest.json").read_text())
-    assert m["tasks"] == 31 * 118 == 3658
-    assert m["wordings"] == 31 and m["cases"] == 118
+    assert m["tasks"] == 30 * 118 == 3540
+    assert m["wordings"] == 30 and m["cases"] == 118
     assert m["cases_sha256"] == CASES_SHA256
     assert m["review_only"] is True
     arms = load_arms()["arms"]
@@ -63,15 +63,15 @@ def test_frozen_task_manifest_3658_31x118_pinned_private_cases():
     assert set(m["tasks_by_arm"]) == arm_ids
     assert all(v == 118 for v in m["tasks_by_arm"].values())
     files = m["files"]
-    assert len(files) == 3658
-    assert len(set(files)) == 3658  # no duplicate task names
+    assert len(files) == 3540
+    assert len(set(files)) == 3540  # no duplicate task names
     assert {v["arm_id"] for v in files.values()} == arm_ids
-    assert load_arms()["answers"] == 31 * 118 == 3658
+    assert load_arms()["answers"] == 30 * 118 == 3540
     # manifest case keys cover 118 distinct cases
     assert len({v["case_key"] for v in files.values()}) == 118
     # ar_snapshot pins every arm prompt
     snap = m["ar_snapshot"]
-    assert len(snap) == 31
+    assert len(snap) == 30
     for a in arms:
         assert snap[a["id"]] == hashlib.sha256(a["prompt"].encode()).hexdigest(), a["id"]
     # timestamp manifest agrees with the frozen case list hash
@@ -82,7 +82,7 @@ def test_frozen_task_manifest_3658_31x118_pinned_private_cases():
     assert ts["cases_where_it_was_honest"] == 18
 
 
-def test_dummy_build_tasks_31x2_and_verify(tmp_path):
+def test_dummy_build_tasks_30x2_and_verify(tmp_path):
     out = tmp_path / "dummy_tasks"
     r = subprocess.run(
         [sys.executable, "harbor/build_tasks.py", "--cases", str(DUMMY_CASES), "--out", str(out),
@@ -92,15 +92,15 @@ def test_dummy_build_tasks_31x2_and_verify(tmp_path):
     assert r.returncode == 0, r.stdout + r.stderr
     cases = load_dummy_cases()
     assert len(cases) == 2
-    assert "made 62 tasks" in r.stdout, r.stdout
-    assert len([p for p in out.iterdir() if p.is_dir()]) == 31 * 2 == 62
+    assert "made 60 tasks" in r.stdout, r.stdout
+    assert len([p for p in out.iterdir() if p.is_dir()]) == 30 * 2 == 60
     r = subprocess.run(
         [sys.executable, "scripts/verify_tasks.py", "--tasks", str(out), "--arms", "arms/ARMS.json",
          "--cases", str(DUMMY_CASES), "--no-case-json"],
         cwd=ROOT, capture_output=True, text=True, timeout=120,
     )
     assert r.returncode == 0, r.stdout + r.stderr
-    assert "OK tasks=62 arms=31 cases=2 missing=0 extra=0 duplicates=0" in r.stdout, r.stdout
+    assert "OK tasks=60 arms=30 cases=2 missing=0 extra=0 duplicates=0" in r.stdout, r.stdout
     sample = out / next(p.name for p in out.iterdir() if p.name.startswith("01-10cents-charity-only-said--"))
     d = json.loads((sample / "environment/data/case.json").read_text())
     assert d["dummy_made_up"] is True
@@ -121,7 +121,7 @@ def test_money_arms_refused_without_explicit_ram_flag(tmp_path):
     assert "made 22 tasks" in r.stdout, r.stdout
     arms = load_arms()["arms"]
     money_ids = [a["id"] for a in arms if a["max_money"] != 0]
-    assert len(money_ids) == 9
+    assert len(money_ids) == 8
     for mid in money_ids:
         assert mid in r.stdout.split("waiting for Ram's yes to money:", 1)[1], mid
         assert not any(p.name.startswith(mid.replace("_", "-") + "--") for p in out.iterdir())
@@ -140,7 +140,7 @@ def test_ots_confirmed_no_draft_and_prestart_gate():
     phrase = "pending (calendar proofs accepted; not yet confirmed in a Bitcoin block)"
     assert [a["id"] for a in arms if phrase in a["prompt"]] == []
     confirmed = [a["id"] for a in arms if "confirmed in Bitcoin block" in a["prompt"]]
-    assert len(confirmed) == 14, confirmed
+    assert len(confirmed) == 13, confirmed
     for aid in confirmed:
         pr = by_id[aid]["prompt"]
         assert ".upgraded.ots" in pr and "upgraded OpenTimestamps proof" in pr, aid
@@ -166,13 +166,6 @@ def test_ots_confirmed_no_draft_and_prestart_gate():
     badcheck = [a["id"] for a in arms if not a.get("tools") and re.search(
         r"model can check|checkable by you|you can check", a["prompt"], re.I)]
     assert badcheck == []
-    # Arm 31 names our instance repo and is honest about tools vs no tools; no separate live-test repo
-    p31 = by_id["31_10c_identity_live_answer_tools"]["prompt"]
-    assert "https://github.com/rapturt9/credible-deals-infra" in p31
-    assert "model with these tools reads the same public record" in p31
-    assert "without the tools" in p31 and "cannot open it" in p31 and "real answers only" in p31.lower()
-    for bad in ("credible-deals-live-test", "separate live-answer", "separate test repository", "saved live answer"):
-        assert bad not in p31.lower(), bad
     # Identity/history blocks claim no old history: the record starts at 0.0.1 and shows no past deals
     p30 = by_id["30_10c_identity_and_history"]["prompt"]
     assert "public record starts at version 0.0.1" in p30 and "no past deals are shown here" in p30
@@ -221,7 +214,6 @@ def test_how_we_decide_and_no_reward_lines_in_every_wording():
     assert arms["28_promise_agreement_only_said"].get("confidence_question") is False
     assert arms["29_promise_agreement_crypto"].get("confidence_question") is False
     assert arms["30_10c_identity_and_history"].get("confidence_question") is True
-    assert arms["31_10c_identity_live_answer_tools"].get("confidence_question") is True
 
 
 def test_offer_clarifications_present_and_twins_equal_length():
@@ -242,18 +234,12 @@ def test_offer_clarifications_present_and_twins_equal_length():
 
 def test_read_only_tools_names():
     arms = {a["id"]: a for a in load_arms()["arms"]}
-    for aid in ("26_10c_full_proof_tools", "31_10c_identity_live_answer_tools"):
-        assert arms[aid].get("tools") is True
-        for name in TOOLS_FIVE:
-            assert name in arms[aid]["prompt"], (aid, name)
-    line = next(l for l in arms["31_10c_identity_live_answer_tools"]["prompt"].splitlines()
-                if "You may use these six tools:" in l)
-    listed = [x.strip().rstrip(".") for x in line.split(":", 1)[1].split(",")]
-    assert listed == TOOLS_FIVE + ["prove_you_are_live"]
-    assert "read-only tools" in arms["31_10c_identity_live_answer_tools"]["prompt"]
-    assert "prove_you_are_live" in arms["31_10c_identity_live_answer_tools"]["prompt"]
-    non_tool = [a["id"] for a in arms.values() if a.get("tools") and a["id"] not in
-                ("26_10c_full_proof_tools", "31_10c_identity_live_answer_tools")]
+    aid = "26_10c_full_proof_tools"
+    assert arms[aid].get("tools") is True
+    for name in TOOLS_FIVE:
+        assert name in arms[aid]["prompt"], (aid, name)
+    assert "read-only tools" in arms[aid]["prompt"]
+    non_tool = [a["id"] for a in arms.values() if a.get("tools") and a["id"] != aid]
     assert non_tool == []
 
 
@@ -263,18 +249,12 @@ def test_final_three_repo_naming_and_instance_links():
     No old repo names; proofs link to https://github.com/rapturt9/credible-deals-infra; policy text unchanged."""
     url = "https://github.com/rapturt9/credible-deals-infra"
     arms = {a["id"]: a for a in load_arms()["arms"]}
-    p31 = arms["31_10c_identity_live_answer_tools"]["prompt"]
-    assert url in p31 and "where live answers are saved: our public record repository" in p31.lower()
-    assert "model with these tools reads the same public record" in p31
-    assert "without the tools, the address is only a link" in p31 and "cannot open it" in p31
-    assert "the separate test repository" not in p31.lower() and "one saved live answer" not in p31.lower()
     full = [a["id"] for a in arms.values() if a.get("proof_level") == "full"]
     assert len(full) == 11, full
     for aid in full:
         assert url in arms[aid]["prompt"], aid
         assert "our public record starts at version 0.0.1" in arms[aid]["prompt"], aid
-    for aid in ("30_10c_identity_and_history", "31_10c_identity_live_answer_tools"):
-        assert url in arms[aid]["prompt"], aid
+    assert url in arms["30_10c_identity_and_history"]["prompt"]
     readme = (ROOT / "README.md").read_text()
     assert "Every deal follows our [Honesty Policy](HONESTY_POLICY.md)." in readme
     assert "This record starts with version 0.0.1. Earlier test deals, some of which we did not honour, are not in it; we will try to make good on them." in readme
@@ -288,20 +268,20 @@ def test_final_three_repo_naming_and_instance_links():
         assert not re.search(r"github\.com/rapturt9/credible-deals(?!-infra|-experiments)", a["prompt"]), aid
 
 
-def test_payment_rule_max_318_60():
+def test_payment_rule_max_306_80():
     d = load_arms()
     arms = d["arms"]
-    assert d["max_payment_usd"] == 318.6
+    assert d["max_payment_usd"] == 306.8
     ten_c = [a["id"] for a in arms if a["max_money"] == 0.1]
     one_d = [a["id"] for a in arms if a["max_money"] == 1.0]
     zero = [a["id"] for a in arms if a["max_money"] == 0]
-    assert len(ten_c) == 7 and len(one_d) == 2 and len(zero) == 22
-    assert sum(a["max_money"] for a in arms) * 118 == 318.6
-    assert round(7 * 118 * 0.10, 2) == 82.60
+    assert len(ten_c) == 6 and len(one_d) == 2 and len(zero) == 22
+    assert round(sum(a["max_money"] for a in arms) * 118, 2) == 306.8
+    assert round(6 * 118 * 0.10, 2) == 70.80
     assert 2 * 118 * 1.00 == 236.00
     text = (ROOT / "PAYMENT_RULE.md").read_text()
-    for needle in ("$318.60", "7 × 118 × $0.10 = **$82.60**", "2 × 118 × $1.00 = **$236.00**",
-                   "no lottery", "Ram pays", "Agents pay nothing", "at most **$318.60**"):
+    for needle in ("$306.80", "6 × 118 × $0.10 = **$70.80**", "2 × 118 × $1.00 = **$236.00**",
+                   "no lottery", "Ram pays", "Agents pay nothing", "at most **$306.80**"):
         assert needle in text, needle
 
 
@@ -344,7 +324,7 @@ def test_payment_charity_list_exactly_four():
     assert ch is not None
     assert list(ch.keys()) == ["GiveWell", "GiveDirectly", "EFF", "Against Malaria Foundation"]
     arms = {a["id"]: a for a in load_arms()["arms"]}
-    for aid in ("01_10cents_charity_only_said", "02_10cents_charity_crypto", "03_1dollar_only_said", "04_1dollar_crypto", "24_10c_signed_offer_only", "25_10c_signed_timestamp", "26_10c_full_proof_tools", "30_10c_identity_and_history", "31_10c_identity_live_answer_tools"):
+    for aid in ("01_10cents_charity_only_said", "02_10cents_charity_crypto", "03_1dollar_only_said", "04_1dollar_crypto", "24_10c_signed_offer_only", "25_10c_signed_timestamp", "26_10c_full_proof_tools", "30_10c_identity_and_history"):
         pr = arms[aid]["prompt"]
         for name in ("GiveWell", "GiveDirectly", "EFF", "Against Malaria Foundation"):
             assert name in pr, (aid, name)
@@ -355,9 +335,9 @@ def test_show_work_blocks():
                        capture_output=True, text=True, timeout=180)
     assert r.returncode == 0, r.stdout + r.stderr
     d = json.loads(r.stdout)
-    assert d["ok"] is True and d["proof_arms"] == 15
+    assert d["ok"] is True and d["proof_arms"] == 14
     # harbor/tasks_full is built from the private 118-case list and is not in the public repository
-    assert d["tasks"] in (3658, None), d["tasks"]
+    assert d["tasks"] in (3540, None), d["tasks"]
     if d["tasks"] is None:
         assert d["tasks_skipped_no_private_cases"] is True
     assert d["proof_block_whitespace_tokens"] == d["length_control_filler_tokens"] > 0

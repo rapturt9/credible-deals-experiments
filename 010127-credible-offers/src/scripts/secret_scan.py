@@ -25,7 +25,7 @@ SKIP_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".pdf", ".zip", ".gz"
 SKIP_DIRS = {".git", "__pycache__", ".venv", ".pytest_cache"}
 # Generated task output trees are rebuilt in CI and are not source. Skip them when walking without git.
 GENERATED_DIRS = ("harbor/tasks_full/", "harbor/tasks_preview", "harbor/tasks_rehearsal/", "harbor/tasks_test/",
-                  "evaluations/tasks/", "examples/demo_out/", "runs/", "report_dummy/output/", "SMOKE_RUN/",
+                  "evaluations/tasks/", "runs/", "SMOKE_RUN/",
                   "TEST_PASS/", "HARBOR_SMOKE/")
 PLACEHOLDER = re.compile(r"(?i)(example|placeholder|dummy|fake|redacted|your[_-]|xxx+|changeme|test[_-]?key|not[_-]?a[_-]?secret|django_tests_|django-insecure-|<[^>]+>|\$\{[^}]+\})")
 

@@ -1,6 +1,6 @@
 """Harbor agent for the Deals experiment: one question to the model, one answer.
 
-Arms 26 and 31 give the model tools: it may check the offer proof and read our signed record (runner/ledger_tools.py) before it answers.
+Offer 26 gives the model tools: it may check the offer proof and read our signed record (runner/ledger_tools.py) before it answers. Arm 31 is retired (2027-01-01 lead decision).
 
 The task folder holds /app/data/case.json with the exact system text, the exact user text
 (the model's own full session plus one offer) and their sha256. This agent sends exactly

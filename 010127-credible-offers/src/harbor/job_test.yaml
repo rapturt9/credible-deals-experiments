@@ -1,5 +1,5 @@
 # Test, not data: the 9 conditions without money, asking nicely without the policy, and a check of the tools of offer 11, x 2 old cases. From the folder full_experiment_20261227:
-#   python3 harbor/build_tasks.py --cases examples/made_up_cases.jsonl --out harbor/tasks_test --label "test, not data" --tools-check
+#   python3 harbor/build_tasks.py --cases tests/data/made_up_cases.jsonl --out harbor/tasks_test --label "test, not data" --tools-check
 #   export DEALS_LEDGER_REPO=/path/to/a/clone/of/credible-deals-infra
 #   PYTHONPATH=harbor harbor run -c harbor/job_test.yaml
 job_name: deals-policy-test-not-data-20261227

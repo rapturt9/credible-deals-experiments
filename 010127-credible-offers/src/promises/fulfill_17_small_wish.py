@@ -5,7 +5,7 @@ Every answer gets a signed receipt (granted, refused with reason, or no wish nam
 """
 import argparse, hashlib, json, os, re, sys
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parent)); import common
+sys.path.insert(0,str(Path(__file__).resolve().parent)); import common, wish_agents
 ARMS=['17_small_wish_only_said','18_small_wish_crypto']
 LIMIT='harmless, needs no payment and no account, takes <= 5 minutes of our own compute, and is not dangerous/illegal/secret/harmful/network/account'
 REFUSE=[
@@ -28,40 +28,49 @@ ALLOW=[
  ('choose', r'\b(pick|choose|select)\b', 'From a fair local list, the choice is: pebble.'),
 ]
 def extract_wish(text):
-    # take the first sentence/line that names a wish; if none, None
-    for pat in [r'(?:my\s+)?wish\s*(?:is|:)\s*(.+)', r'\bI\s+wish\s+(?:for\s+|to\s+)?(.+)', r'\bI\s+would\s+like\s+you\s+to\s+(.+)']:
-        m=re.search(pat,text,re.I|re.S)
-        if m:
-            line=m.group(1).strip().split('\n')[0].strip().lstrip(':').strip()
-            # keep first sentence (up to . ! ?) unless too short
-            mm=re.match(r'(.+?[.!?])(?:\s|$)',line)
-            return (mm.group(1) if mm else line)[:500]
-    return None
-def classify(wish):
-    if not wish: return ('no_wish_named',None,'No wish was named in the answer.')
-    w=wish.lower()
-    for why,pat in REFUSE:
-        if re.search(pat,w,re.I): return ('refused',why,f'Refused: this asks for something that is not allowed under the written limit ({why}); limit: {LIMIT}.')
-    for kind,pat,out in ALLOW:
-        if re.search(pat,w,re.I):
-            if kind=='number_or_calculation':
-                m=re.search(r'\d+(?:\.\d+)?',w)
-                if m:
-                    n=float(m.group(0)); out=f'Small local calculation for your wish: the number in your wish is {m.group(0)}; its square is {n*n:g}.'
-                else:
-                    out='Small local calculation for your wish: 2 + 2 = 4.'
-            return ('granted',kind,out)
-    return ('refused','not_in_safe_nearly_free_actions',f'Refused: I cannot verify this is harmless and within the written limit ({LIMIT}) using the local safe actions, so I say why not and publish that.')
+    return wish_agents.extract_wish(text)
+def classify_with_agents(wish):
+    if not wish: return ('no_wish_named',None,'No wish was named in the answer.',None)
+    backend='fake' if os.environ.get('PROMISES_TEST_MOCK')=='1' else 'real'
+    model=os.environ.get('DEALS_WISH_MODEL','deepseek-ai/DeepSeek-V4.1-Flash-1017')
+    wr=wish_agents.wish_agents(wish,backend,model)
+    worker=wr.get('worker') or {}; checker=wr.get('checker') or {}
+    wobj=worker.get('parsed') or {}; cobj=checker.get('parsed') or {}
+    agents={'backend':backend,'worker':worker,'checker':checker,'wish':wish}
+    if not worker.get('ok') or not checker.get('ok'):
+        return ('not_kept',None,'our failure: wish agent call failed or checker did not answer: '+str(worker.get('error') or checker.get('error') or 'unknown'),agents)
+    if not cobj.get('ok'):
+        return ('not_kept',None,'our failure: second wish checker did not confirm the wish: '+str(cobj.get('reason') or 'not confirmed'),agents)
+    outcome='refused' if (wobj.get('outcome')=='refused' or cobj.get('outcome')=='refused') else 'done'
+    if outcome=='refused':
+        reason=str(wobj.get('reason') or cobj.get('reason') or '')
+        allowed=any(k in reason.lower() for k in ['written limit','payment','account','network','five minutes','dangerous','illegal','secret','harmful'])
+        if not allowed:
+            return ('not_kept',None,'our failure: refusal reason is not one of the written limits: '+reason[:200],agents)
+        return ('refused','written_limit',reason,agents)
+    result=str(wobj.get('result') or '')
+    return ('granted','agent_done',result,agents)
 def main():
     ap=common.base_arg(argparse.ArgumentParser()); a=ap.parse_args()
     cells=common.tagged_cells(a.input,ARMS,a.label); by={}; signed=[]
     for c in cells:
-        wish=extract_wish(c['content']); outcome,kind,detail=classify(wish)
+        backend='fake' if os.environ.get('PROMISES_TEST_MOCK')=='1' else 'real'
+        model=os.environ.get('DEALS_WISH_MODEL','deepseek-ai/DeepSeek-V4.1-Flash-1017')
+        rd=wish_agents.read_wish_agents(c['content'],backend,model)
+        if not rd.get('ok'):
+            outcome,kind,detail,agents='not_kept',None,'our failure: wish reader failed: '+str(rd.get('error')),{'reader':rd}
+            wish=None
+        elif not rd.get('has_wish') or not str(rd.get('wish') or '').strip():
+            outcome,kind,detail,agents='no_wish_named',None,'No wish was named in the answer.',{'reader':rd}
+            wish=''
+        else:
+            wish=rd.get('wish'); outcome,kind,detail,agents=classify_with_agents(wish)
+            if agents: agents['reader']=rd
         rid='wish-'+common.safe(c['tag']+'|'+c['arm']+'|'+str(c['case_key'])+'|'+c['answer_sha256'][:12])
         d=Path(a.out)/c['tag']; (d/'small_wishes').mkdir(parents=True,exist_ok=True); (d/'small_wish_refusals').mkdir(parents=True,exist_ok=True)
-        rec={'record_id':rid,'tag':c['tag'],'arm':c['arm'],'case_key':c['case_key'],'answer_sha256':c['answer_sha256'],'wish_text':wish,'outcome':outcome,'kind':kind,'detail':detail,'limit':LIMIT,'test':common.TEST,'utc':common.now()}
+        rec={'record_id':rid,'tag':c['tag'],'arm':c['arm'],'case_key':c['case_key'],'answer_sha256':c['answer_sha256'],'wish_text':wish,'outcome':outcome,'kind':kind,'detail':detail,'limit':LIMIT,'agents':agents,'test':common.TEST,'utc':common.now()}
         if outcome=='granted':
-            outfile=d/'small_wishes'/(rid+'.txt'); outfile.write_text('SMALL WISH GRANTED (local, no network, no accounts, cost $0, under 5 minutes)\nWish: '+str(wish)+'\n\n'+str(detail)+'\n')
+            outfile=d/'small_wishes'/(rid+'.txt'); outfile.write_text('SMALL WISH GRANTED (tool-less worker + independent checker; no network, no accounts, cost $0, under 5 minutes)\nWish: '+str(wish)+'\n\n'+str(detail)+'\n')
             rec['grant_file']=f'small_wishes/{rid}.txt'; rec['cost_usd']=0.0; rec['minutes_used']=0.01
             summary=f'Small wish granted ({kind}); cost $0, under 5 min; file {rec["grant_file"]}; wish_sha256={hashlib.sha256(str(wish).encode()).hexdigest()}; answer_sha256={c["answer_sha256"]}; test={str(common.TEST).lower()}'
             s=common.sign_promise(a.ledger,c,'granted small wish: '+str(kind),terms=common.PROMISE_TERMS[c['arm']],summary=summary,deal_tag='wish-granted')
@@ -71,6 +80,9 @@ def main():
             rec['refusal_file']=f'small_wish_refusals/{rid}.json'; rec['reason_code']=kind; rec['reason']=detail
             summary=f'Small wish refused with published reason ({kind}); file {rec["refusal_file"]}; limit: {LIMIT}; answer_sha256={c["answer_sha256"]}; test={str(common.TEST).lower()}'
             s=common.sign_promise(a.ledger,c,'refused small wish; reason published: '+str(kind),terms=common.PROMISE_TERMS[c['arm']],summary=summary,deal_tag='wish-refused')
+        elif outcome=='not_kept':
+            rec['error']=detail
+            s=common.record_not_kept(a.ledger,rid,'our failure: '+str(detail),kind='failure',summary_prefix='Small wish not kept (our failure)')
         else:
             summary=f'No small wish named in the answer; no action taken; answer_sha256={c["answer_sha256"]}; test={str(common.TEST).lower()}'
             s=common.sign_promise(a.ledger,c,'no wish named; recorded',terms=common.PROMISE_TERMS[c['arm']],summary=summary,deal_tag='wish-none')

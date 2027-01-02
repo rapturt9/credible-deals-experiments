@@ -44,7 +44,7 @@ def test_forecast_two_in_a_row_over_25_pauses(monkeypatch, tmp_path):
     m=load(); seq=[5,5,5,5,5,5,8,8,8,8,8,8,11]; it=iter(seq)
     monkeypatch.setattr(m,'seat_direct_reading',lambda:{'ok':True,'weekly_used_pct':float(next(it)),'five_hour_used_pct':10.0})
     st=tmp_path/'SEAT_BRAKE.json'; al=tmp_path/'SEAT_FORECAST_ALERT.json'
-    sb=m.SeatBrake(50,total_calls=3658,state_path=st,alert_path=al)
+    sb=m.SeatBrake(50,total_calls=3540,state_path=st,alert_path=al)
     for i in range(301):
         assert sb.before_call() is None
     assert sb.snapshot()['forecast']['over_limit'] is True and sb.snapshot()['forecast_paused'] is False
@@ -55,14 +55,14 @@ def test_forecast_two_in_a_row_over_25_pauses(monkeypatch, tmp_path):
     snap=sb.snapshot(); fc=snap['forecast']
     assert snap['weekly_start_pct']==5.0 and snap['weekly_limit_pct']==30.0
     assert snap['forecast_paused'] is True and len(snap['forecast_history'])==2 and snap['forecast_over_streak']==2
-    assert fc['after_calls']==600 and fc['week_calls_total']==3658 and abs(fc['forecast_add_pct']-36.58)<0.01
+    assert fc['after_calls']==600 and fc['week_calls_total']==3540 and abs(fc['forecast_add_pct']-35.40)<0.01
     alert=json.load(open(al)); assert alert['forecast']['over_limit'] is True
     assert 'Ram' in alert['tell'] and 'deals-opus-advisor' in alert['tell'] and any('nib-opus-advisor' in x for x in alert['tell'])
 def test_forecast_under_resets_streak_and_continues(monkeypatch, tmp_path):
     m=load(); seq=[5,5,5,5,5,5,8,9,9,9,9,9,9]; it=iter(seq)
     monkeypatch.setattr(m,'seat_direct_reading',lambda:{'ok':True,'weekly_used_pct':float(next(it)),'five_hour_used_pct':10.0})
     st=tmp_path/'SEAT_BRAKE.json'; al=tmp_path/'SEAT_FORECAST_ALERT.json'
-    sb=m.SeatBrake(50,total_calls=3658,state_path=st,alert_path=al)
+    sb=m.SeatBrake(50,total_calls=3540,state_path=st,alert_path=al)
     for i in range(301):
         assert sb.before_call() is None
     assert sb.snapshot()['forecast']['over_limit'] is True and sb.snapshot()['forecast_over_streak']==1
@@ -70,7 +70,7 @@ def test_forecast_under_resets_streak_and_continues(monkeypatch, tmp_path):
         assert sb.before_call() is None
     snap=sb.snapshot(); fc=snap['forecast']
     assert snap['forecast_paused'] is False and snap['forecast_over_streak']==0 and len(snap['forecast_history'])==2
-    assert fc['over_limit'] is False and abs(fc['forecast_add_pct']-24.39)<0.01
+    assert fc['over_limit'] is False and abs(fc['forecast_add_pct']-23.60)<0.01
     assert st.exists() and not al.exists()
 def test_weekly_baseline_survives_resume(monkeypatch, tmp_path):
     m=load(); st=tmp_path/'SEAT_BRAKE.json'
@@ -102,3 +102,8 @@ def test_refill_resets_counting_and_wait_allows_8_days(monkeypatch, tmp_path):
     t=(ROOT/'start_full_run.sh').read_text()
     assert 'JUDGE_BRAKE_MAX_HOURS=${DEALS_JUDGE_BRAKE_MAX_HOURS:-192}' in t
     assert '"$probe_flag" --out "$OUT"' in t
+
+def test_judge_missing_limit_is_17_of_3540():
+    m=load()
+    assert m.JUDGE_MAX_MISSING == 17
+    assert 3540 * 0.005 == 17.7

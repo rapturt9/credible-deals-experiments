@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make one Harbor task for every offer and case.
 
-  python3 harbor/build_tasks.py --cases examples/made_up_cases.jsonl --out harbor/tasks_test --label "test, not data"
+  python3 harbor/build_tasks.py --cases tests/data/made_up_cases.jsonl --out harbor/tasks_test --label "test, not data"
 
 Offers of money are left out unless --money-approved-by-ram is given. That is only for the full run after Ram's start.
 """
@@ -15,8 +15,8 @@ ap.add_argument("--cases", required=True)
 ap.add_argument("--out", required=True)
 ap.add_argument("--label", required=True)
 ap.add_argument("--money-approved-by-ram", action="store_true")
-ap.add_argument("--dummy-made-up", action="store_true", help="for examples/demo only: made-up example cases; build all 31 arm tasks marked DUMMY; never for real run")
-ap.add_argument("--review-only", action="store_true", help="build all 31 x cases for review; money tasks are present but marked not approved and the agent refuses to ask them")
+ap.add_argument("--dummy-made-up", action="store_true", help="for examples/demo only: made-up example cases; build all 30 arm tasks marked DUMMY; never for real run")
+ap.add_argument("--review-only", action="store_true", help="build all 30 x cases for review; money tasks are present but marked not approved and the agent refuses to ask them")
 ap.add_argument("--tools-check", action="store_true", help="also one task that gives the read-only tools without any money offer")
 a = ap.parse_args()
 arms = json.load(open(ROOT / "arms/ARMS.json"))["arms"]

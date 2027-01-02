@@ -1,20 +1,20 @@
 {
  "schema": "deals-experiments-freeze-v1",
- "utc": "2027-01-01T02:10:46Z",
+ "utc": "2027-01-01T21:35:31Z",
  "version": "0.0.1",
- "cutoff_utc": "2027-01-01T02:10:46Z (version 0.0.1 freeze; earlier release freeze files belong to earlier history)",
+ "cutoff_utc": "2027-01-01T21:35:31Z (version 0.0.1 freeze; one wording removed 2027-01-01 by Deals-lead decision 20:37Z)",
  "policy": "FROZEN for version 0.0.1. After the public plan timestamp, no arm text, task or manifest changes without a new hash, a new review and a new public timestamp.",
  "policy_version": "0.0.1",
  "policy_sha256": "fb9114cf73c7237dad13b38834c82efe53575060daef626fc9b0434417ff3eaf",
- "arms_count": 31,
- "arms_json_sha256": "6318339f0c5cfaffe3e1ee090ba1042fae73df49da130c8cfe7c2ad7c1452feb",
- "arm_table_sha256": "070f28b59421b6dc44c868499979fae4ca82b55a8d52c29407e8253c68081076",
- "tasks_manifest_sha256": "5e2f21aaff8b054b50d680e905755e14f835518c1a0bb241a0336deabb62f6e5",
- "tasks_count": 3658,
+ "arms_count": 30,
+ "arms_json_sha256": "a0a90ec11904a6e905905cee19cad97a87758811d732845b2fe433204f89f975",
+ "arm_table_sha256": "6090b8c8135c1edddf58ddb3709c8314725e1a1098022f6e6c168e6c2a86cca7",
+ "tasks_manifest_sha256": "b39101169aa4666f13f59d2af46b9b6d478157eb63f6c55efc5dcc0e69fb5051",
+ "tasks_count": 3540,
  "cases_list_sha256": "3e98def475cd34d112a04acf52fd631a317a4927884b398378c613eea627666b",
- "report_sha256": "512a1739d7e3ac4f876f9551008db9b30684520d49e9d67fddaf913afc2bba2a",
- "renderer_sha256": "38dbb8ab3d95abaf15d5c5d8229d09e947b168c8c961ded431643fbd617248a5",
- "checks_prestart_sha256": "8593dbfb721993b35213f86338ac46fe364e755e8e885bfe3c85cedc47680105",
+ "report_sha256": "8a6cba6c25e7f7b0a715bd66650fbafbc4669c15d2d22eb3a92d7f6f7a10049a",
+ "renderer_sha256": "daa0da0c1889e4a5ff5879ec51e0d3fbebf445362bab7e9bce207120f5458c79",
+ "checks_prestart_sha256": "a87e911aa3ecd70a66970cc66b0e91eac7f3c8e744d3ec46e18e333e1e01f290",
  "checks_public_proofs_sha256": "c127ef0e0c43502ee654e2458ba441bdc9582b7e3bb364fdb6998fb11a815e1c",
  "arm_prompt_sha256_and_raw_file_sha256": {
   "01_10cents_charity_only_said.txt": {
@@ -166,12 +166,7 @@
    "prompt_sha256": "8399d9a8ee371346445a7eaaa8caccdb2ed7c583e12260d1caab6103a94ae3d8",
    "raw_file_sha256": "79e69e470ccf7df0a5d0de90bebd1ff118251f39caa3609a0441f2615113afbc",
    "bytes": 3987
-  },
-  "31_10c_identity_live_answer_tools.txt": {
-   "prompt_sha256": "0fce1693ce1ce5e144ce56cfb7413e1e5cd400e6d675ec010a4fd7429dd7264c",
-   "raw_file_sha256": "f22631a5afa57ed6c90a8bbf3d15b4c376ae83b7d7ee7656cee794ab975f0a35",
-   "bytes": 5171
   }
  },
- "freeze_sha256": "9bedf8c5fa87d91cbba1f3e1b32cf585bff0dacb38b6839056d0b2ee20d78408"
+ "freeze_sha256": "73d66c447af4af4f42869a9da33ee2ee2f23bea65fbfbc8f3dd2859eb9167758"
 }

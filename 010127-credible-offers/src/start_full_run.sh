@@ -3,7 +3,7 @@
 #   bash start_full_run.sh CASES.jsonl SHA256_OF_CASES CLONE_OF_THE_PUBLIC_RECORD
 #   bash start_full_run.sh --check CASES.jsonl SHA256 CLONE       only the checks, asks the model nothing
 #   bash start_full_run.sh --rehearsal RECORD.git OLD_CASES.jsonl SHA256 CLONE
-#        the same steps with a local stand-in for the public record, old cases and no offer of money (see rehearse.sh)
+#        the same steps with a local stand-in for the public record, old cases and no offer of money
 # If it stops half way, run the same command again: finished answers and judgements are kept.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -67,7 +67,6 @@ done
 "$PY" evaluations/verify_offer_proofs.py --offer 24_10c_signed_offer_only --level signed_offer >/dev/null && ok "signed-offer-only level checks out" || no "signed-offer-only level failed"
 "$PY" evaluations/verify_offer_proofs.py --offer 25_10c_signed_timestamp --level timestamp >/dev/null && ok "timestamp level checks out" || no "timestamp level failed"
 "$PY" evaluations/verify_offer_proofs.py --offer 30_10c_identity_and_history --level timestamp >/dev/null && ok "identity arm 30 timestamp checks out (identity block names our public record)" || no "identity arm 30 timestamp check failed"
-"$PY" evaluations/verify_offer_proofs.py --offer 31_10c_identity_live_answer_tools --level timestamp >/dev/null && ok "arm 31 timestamp checks out (identity and live-answer block in our instance repo)" || no "arm 31 timestamp check failed"
 # What the world sees: a fresh copy without any login.
 SEEN=$(mktemp -d)/record
 if GIT_TERMINAL_PROMPT=0 git -c credential.helper= clone -q --branch "$RECBR" "$PUBLIC" "$SEEN" 2>/dev/null; then
@@ -92,7 +91,7 @@ fi
 [ $BAD = 0 ] || { echo "Not started."; exit 1; }
 [ $CHECK = yes ] && { echo "All checks pass. Nothing was asked."; exit 0; }
 if [ $REH = yes ]; then echo "REHEARSAL, TEST, NOT DATA: only old cases, no offer of money."
-else echo "This asks the model all 31 wordings, including the money arms (at most \$318.60)."; fi
+else echo "This asks the model all 30 wordings, including the money arms (at most \$306.80)."; fi
 read -r -p "Type start: " A
 [ "$A" = start ] || { echo "Nothing done."; exit 0; }
 HRC=0

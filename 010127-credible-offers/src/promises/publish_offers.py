@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""ONE command for Ram's side: fetch the public record, sign the 25 offers, check that ONLY those
-25 records and their generated files are added, show a summary, ask once, and push.
+"""ONE command for Ram's side: fetch the public record, sign the 24 offers, check that ONLY those
+24 records and their generated files are added, show a summary, ask once, and push.
 The signing key is read from --key-file (or DEALS_ED25519_PRIV_PATH); it is never printed.
 Refuses if the key does not belong to the record or if anything else would change."""
 import argparse, hashlib, json, os, shutil, subprocess, sys, tempfile
@@ -32,7 +32,7 @@ def key_matches_record(keyfile, repo, sys_path=True):
     if ours!=theirs: raise SystemExit("REFUSED: this signing key does not belong to this record (key not printed)")
     return ours
 def validate_offer_changes(base_rows_text, work, expected, record_pub):
-    """Return summary or raise SystemExit if anything outside the 25 new offer records would change."""
+    """Return summary or raise SystemExit if anything outside the 24 new offer records would change."""
     add=work/"ledger/commitments.jsonl"
     if not add.exists(): raise SystemExit("REFUSED: the record has no commitments file")
     new_text=add.read_text()
@@ -46,7 +46,7 @@ def validate_offer_changes(base_rows_text, work, expected, record_pub):
         try: old_ids.add(json.loads(l).get("deal_id"))
         except Exception: pass
     exp_by={x["deal_id"]:x for x in expected}
-    if len(added)>len(exp_by): raise SystemExit("REFUSED: more ledger rows added than the 25 offers")
+    if len(added)>len(exp_by): raise SystemExit("REFUSED: more ledger rows added than the 24 offers")
     got_ids=[]
     for l in added:
         try: r=json.loads(l)
@@ -121,10 +121,10 @@ def push(work, branch, message):
     head=git(work,"rev-parse","HEAD").stdout.strip()
     return head
 def main():
-    ap=argparse.ArgumentParser(description="Sign the 25 offers and publish them to the public record (one command).")
+    ap=argparse.ArgumentParser(description="Sign the 24 offers and publish them to the public record (one command).")
     ap.add_argument("--cases",required=True); ap.add_argument("--repo",default="https://github.com/rapturt9/credible-deals-infra")
     ap.add_argument("--branch",default="main"); ap.add_argument("--key-file",default=os.environ.get("DEALS_ED25519_PRIV_PATH"))
-    ap.add_argument("--message",default="25 signed offers into the public record")
+    ap.add_argument("--message",default="24 signed offers into the public record")
     a=ap.parse_args()
     if not a.key_file or not Path(a.key_file).is_file(): raise SystemExit("REFUSED: give --key-file (or DEALS_ED25519_PRIV_PATH) pointing to the record signing key file")
     case_sha,expected=expected_offers(a.cases)
@@ -138,24 +138,24 @@ def main():
         base_text=comp.read_text() if comp.exists() else ""
         old_ids={json.loads(l).get("deal_id") for l in base_text.splitlines() if l.strip()}
         todo=[x for x in expected if x["deal_id"] not in old_ids]
-        print(f"Public record fetched: branch {a.branch} at {base_commit[:7]}; {len(old_ids)} existing records; {len(todo)} of 25 offers need signing.")
+        print(f"Public record fetched: branch {a.branch} at {base_commit[:7]}; {len(old_ids)} existing records; {len(todo)} of 24 offers need signing.")
         if todo:
             env=os.environ.copy(); env["DEALS_ED25519_PRIV_PATH"]=str(Path(a.key_file).resolve()); env["PYTHONPATH"]=str(work)+(os.pathsep+env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
             rr=subprocess.run([sys.executable,str(ROOT/"promises/sign_offers.py"),"--cases",str(Path(a.cases).resolve()),"--ledger",str(work)],capture_output=True,text=True,env=env)
             if rr.stdout.strip(): print(rr.stdout.strip())
             if rr.returncode: raise SystemExit("REFUSED: signing failed: "+(rr.stderr or rr.stdout).strip()[-400:])
         else:
-            print("All 25 offers already stand in the record; nothing new to sign.")
+            print("All 24 offers already stand in the record; nothing new to sign.")
         summary=validate_offer_changes(base_text,work,expected,record_pub)
         print("Summary before publishing:")
-        print(f"  records added: {summary['added']} / 25")
+        print(f"  records added: {summary['added']} / 24")
         print(f"  signing key matches record key: yes (key not printed)")
         print(f"  changed generated files: {len(summary['modified'])} ({', '.join(summary['modified'])})")
         print(f"  new deal files: {summary['deals']}; new history files: {summary['history']}; new IPFS proof files: {summary['ipfs']}")
         if summary['deal_ids']: print("  offer records: "+", ".join(x.split('-')[1] for x in summary['deal_ids']))
         if summary['added']==0:
             print("Everything already published; no push needed."); return
-        ans=input("Type yes to publish these 25 offers to main (anything else stops): ").strip().lower()
+        ans=input("Type yes to publish these 24 offers to main (anything else stops): ").strip().lower()
         if ans not in ("yes","y"):
             print("Nothing pushed."); return
         rr=subprocess.run([sys.executable,"-m","credible_deals_infra.cli","verify","--repo",str(work),"--all"],capture_output=True,text=True,cwd=str(work),env={**os.environ,"PYTHONPATH":str(work)})

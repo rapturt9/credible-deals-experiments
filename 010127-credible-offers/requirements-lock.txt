@@ -1,0 +1,7 @@
+cryptography==51.0.1
+harbor==0.30.0
+matplotlib==3.11.2
+numpy==2.5.5
+opentimestamps-client==0.8.0
+opentimestamps==0.5.0
+pytest==9.2.0

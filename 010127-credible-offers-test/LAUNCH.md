@@ -24,7 +24,7 @@ bash run_test.sh --check      # only the checks, asks nothing
 bash run_test.sh              # the whole test
 ```
 
-It needs: Python 3.12 with `cryptography`, Harbor, a key for the model service in `SAIL_API_KEY`, and Claude Code with a login for the first judge.
+It needs Python 3.12 with [these packages](../010127-credible-offers/requirements-lock.txt) (Harbor is one of them), a key for the model service in `SAIL_API_KEY`, and Claude Code with a login for the first judge.
 
 | Step | File |
 |---|---|
@@ -50,4 +50,4 @@ The answers stay on our computer, because the messages say that they are in a pr
 
 ## What this test does not cover
 
-The offers with money, the tools, the other 28 versions, the public record and the start program of the [main experiment](../010127-credible-offers/LAUNCH.md).
+The offers with money, the tools, the other messages, the public record and the start program of the [main experiment](../010127-credible-offers/LAUNCH.md).

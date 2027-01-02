@@ -113,9 +113,6 @@ def test_final_three_repo_naming_old_repo_names_absent():
             bad.append(f"{rel}: old repo URL {m.group(0)}")
     assert bad == [], "old repo names in current files: " + "; ".join(bad[:20])
     arms = json.loads((ROOT / "arms/ARMS.json").read_text())["arms"]
-    p31 = next(a for a in arms if a["id"] == "31_10c_identity_live_answer_tools")["prompt"]
-    assert "https://github.com/rapturt9/credible-deals-infra" in p31
-    assert "separate live-answer" not in p31.lower() and "one saved live answer" not in p31.lower()
 
 
 def test_policy_meaning_old_rules_9_and_10_findable():

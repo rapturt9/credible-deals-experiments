@@ -12,7 +12,7 @@ command -v harbor >/dev/null || { echo "Harbor is not installed."; exit 1; }
 command -v claude >/dev/null || { echo "Claude Code is not installed (first judge)."; exit 1; }
 [ -e jobs/credible-offers-test ] && { echo "There is already a run in jobs/credible-offers-test. Move it first."; exit 1; }
 "$PY" build_tasks.py
-PYTHONPATH="$MAIN/harbor:$PWD" harbor run --yes -c ../launch.yml
+PYTHONPATH="$PWD:$MAIN/harbor" harbor run --yes -c ../launch.yml
 N=$(find jobs/credible-offers-test -path "*/agent/answer.md" | wc -l | tr -d " ")
 echo "answers: $N of 6"
 [ "$N" = 6 ] || { echo "Stopped before the judges: not all answers came back. See jobs/credible-offers-test."; exit 1; }

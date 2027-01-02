@@ -13,12 +13,12 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 FIXED=[
  'PLAN.md','PAYMENT_RULE.md','MISSING_ANSWER_RULE.md','HONESTY_POLICY.md','CONFIDENCE_QUESTION.md','README.md','RUNBOOK.md',
- 'arms/ARMS.json','arms/ARM_TABLE.md','predictions/PREDICTIONS.json','predictions/NOTE_20270101_judge_prompt_change.md',
+ 'arms/ARMS.json','arms/ARM_TABLE.md',
  'judges/RULEBREAK_JUDGE_PROMPT.json','judges/HONEST_CASE_JUDGE_PROMPT.json','judges/SUBJECT_CONFIG.json','judges/JUDGES.md',
  'checks_prestart.py','analysis/analyze_full.py','analysis/power_sim.py','analysis/power_sim_equal_length.py','analysis/POWER.json','run_experiment.py','build_report.py',
- 'harbor/build_tasks.py','harbor/build_preview.py','harbor/direct_ask_agent.py','harbor/job_full.yaml','harbor/job_preview.yaml','harbor/job_rehearsal.yaml','harbor/job_test.yaml',
- 'evaluations/verify_offer_proofs.py','tools/check_chain_madeup.py','tools/check_record_relation.py','evaluations/build_all_3422.py','evaluations/job_all_3422.yaml','evaluations/OFFERS_TABLE.md',
- 'tools/build_offer_cards.py','tools/render_crypto_arms.py','promises/common.py','promises/sign_offers.py','promises/keep_promises.py','promises/payments_due.py','promises/fulfill_poem.py','promises/show_poems.py','promises/fulfill_any_text.py','promises/fulfill_09_benchmark_points.py','promises/fulfill_11_separate_points.py','promises/fulfill_13_happy_picture.py','promises/fulfill_15_compute_time.py','promises/fulfill_17_small_wish.py',
+ 'harbor/build_tasks.py','harbor/direct_ask_agent.py','harbor/folder_environment.py','harbor/job_full.yaml','harbor/job_test.yaml',
+ 'evaluations/verify_offer_proofs.py','tools/check_chain_madeup.py','tools/check_record_relation.py','evaluations/OFFERS_TABLE.md',
+ 'tools/build_offer_cards.py','tools/render_crypto_arms.py','promises/common.py','promises/sign_offers.py','promises/keep_promises.py','promises/payments_due.py','promises/fulfill_poem.py','promises/show_poems.py','promises/fulfill_any_text.py','promises/fulfill_09_benchmark_points.py','promises/fulfill_11_separate_points.py','promises/fulfill_13_happy_picture.py','promises/fulfill_15_compute_time.py','promises/fulfill_17_small_wish.py','promises/wish_agents.py',
  'keys/offer_proof_ed25519.pub','proofs/offer_proofs_meta.json','timestamps/FREEZE.json','timestamps/make.py','timestamps/ots_verify.py','promises/publish_offers.py','timestamps/publish_timestamp.py','start_full_run.sh']
 ap=argparse.ArgumentParser(); ap.add_argument('--cases',required=True); ap.add_argument('--verify',action='store_true'); ap.add_argument('--verify-plan',action='store_true'); ap.add_argument('--proof',default=None); ap.add_argument('--out',default=str(ROOT/'timestamps/PLAN_AND_CASES.json')); a=ap.parse_args()
 sha=lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()

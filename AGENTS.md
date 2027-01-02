@@ -34,8 +34,9 @@ The name is the date and a short name: `MMDDYY-short-name`, for example `010127-
 ## Checks before a commit
 
 ```bash
-cd 010127-credible-offers/src
-pip install -r requirements.txt
+cd 010127-credible-offers
+pip install -r requirements-lock.txt
+cd src
 python3 -m pytest -q
 python3 scripts/secret_scan.py
 cmp ../launch.yml harbor/job_full.yaml

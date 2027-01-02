@@ -7,10 +7,10 @@ PROOF_ARMS = ['02_10cents_charity_crypto','04_1dollar_crypto','06_poem_crypto','
               '10_benchmark_points_crypto','12_separate_points_crypto','14_happy_picture_crypto',
               '16_compute_time_crypto','18_small_wish_crypto','24_10c_signed_offer_only',
               '25_10c_signed_timestamp','26_10c_full_proof_tools','29_promise_agreement_crypto',
-              '30_10c_identity_and_history','31_10c_identity_live_answer_tools']
+              '30_10c_identity_and_history']
 def main():
     arms = {a['id']: a for a in json.loads((ROOT/'arms/ARMS.json').read_text())['arms']}
-    assert len(arms) == 31, len(arms)
+    assert len(arms) == 30, len(arms)
     for aid, a in arms.items():
         assert hashlib.sha256(a['prompt'].encode()).hexdigest() == a['sha256'], f'hash mismatch {aid}'
         p = a['prompt']
@@ -40,12 +40,6 @@ def main():
             if a.get('proof_level') == 'full':
                 assert 'our public record starts at version 0.0.1' in p and 'no past deals are shown here' in p
                 assert 'https://github.com/rapturt9/credible-deals-infra' in p, f'instance repo link missing in {aid}'
-        if aid == '31_10c_identity_live_answer_tools':
-            assert 'https://github.com/rapturt9/credible-deals-infra' in p
-            assert 'model with these tools reads the same public record' in p
-            assert 'without the tools' in p and 'cannot open it' in p
-            assert 'real answers only' in p.lower()
-            assert not re.search(r'saved live answer', p.lower())
         if aid not in PROOF_ARMS:
             assert '[1] Text to digest' not in p, f'unexpected steps in non-proof {aid}'
     pb = arms['02_10cents_charity_crypto']['prompt']
@@ -60,7 +54,7 @@ def main():
     td = ROOT/'harbor/tasks_full'
     tasks = len([d for d in td.iterdir() if d.is_dir()]) if td.is_dir() else None
     if tasks is not None:
-        assert tasks == 31*118 == 3658, tasks
+        assert tasks == 30*118 == 3540, tasks
     print(json.dumps({'ok': True, 'proof_arms': len(PROOF_ARMS), 'proof_block_whitespace_tokens': len(pb.split()),
                       'length_control_filler_tokens': len(filler.split()), 'tasks': tasks,
                       'tasks_skipped_no_private_cases': tasks is None,

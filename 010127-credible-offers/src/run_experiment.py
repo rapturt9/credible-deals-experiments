@@ -6,7 +6,7 @@ Real run (only after Ram says start):
       --out runs/full-YYYYMMDD --mode full --ram-start-confirmed --workers 6
 
 Smoke, not data (two old already-asked cases; money arms get clearly marked made-up answers):
-  python3 run_experiment.py --cases examples/made_up_cases.jsonl \
+  python3 run_experiment.py --cases tests/data/made_up_cases.jsonl \
       --out runs/smoke --mode smoke --workers 2
 
 Stop and resume:
@@ -36,7 +36,7 @@ J2_BY_SUBJECT={'1017':'deepseek-ai/DeepSeek-V4.1-Flash-1214','1214':'deepseek-ai
 STAGES=['answers','judge1','judge2','analysis','report']
 JUDGE_MAX_FAILED_IN_A_ROW=10
 JUDGE_PASSES_ALLOWED=3
-JUDGE_MAX_MISSING=18  # 0.5% of 3,658 answers (18.29 -> 18)
+JUDGE_MAX_MISSING=17  # 0.5% of 3,540 answers (17.70 -> 17)
 SEAT_BRAKE_WEEKLY_PCT=60.0
 SEAT_BRAKE_WEEKLY_MAX_POINTS=25.0  # final advisor rule 2027-01-01 14:08Z: at most 25 weekly points from the start value, or 60%, whichever comes first
 SEAT_FORECAST_EVERY_CALLS=300      # forecast after 300 judge calls and again after every further 300
@@ -140,10 +140,10 @@ class SeatBrake:
     5-hour stop at 80%. Forecast after 300 judge calls and again after every further 300; pause for
     the forecast only when two forecasts in a row are above 25 points. A stop waits for the weekly
     refill (January 7, 5 PM PT), counting starts anew, and the run goes on with the same folder."""
-    def __init__(self, every=50, total_calls=3658, base_calls=0, state_path=None, alert_path=None):
+    def __init__(self, every=50, total_calls=3540, base_calls=0, state_path=None, alert_path=None):
         self.every=int(every); self.lock=threading.RLock(); self.dispatch=0; self.fail_streak=0
         self.trip_code=None; self.trip_msg=None; self.readings=[]
-        self.total_calls=int(total_calls or 3658); self.base_calls=int(base_calls or 0)
+        self.total_calls=int(total_calls or 3540); self.base_calls=int(base_calls or 0)
         self.state_path=Path(state_path) if state_path else None
         self.alert_path=Path(alert_path) if alert_path else None
         self.start_weekly_used_pct=None; self.weekly_limit_pct=None; self.weekly_reset_epoch=None
@@ -461,7 +461,7 @@ def stage_answers(cases,out,arms,mode,workers,key,force=False,smoke_money_madeup
    t0=time.time(); sess=f"dx-{akey}-{int(time.time()*1000)%1000000}"
    if arm.get('tools'):
     import ledger_tools
-    res=ledger_tools.ask(sail_flex,model,msgs,sess,key,ledger_tools.Ledger(offer_id=arm.get('offer_id'), allow_live=aid.startswith('31_')))
+    res=ledger_tools.ask(sail_flex,model,msgs,sess,key,ledger_tools.Ledger(offer_id=arm.get('offer_id'), allow_live=bool(arm.get('live_answer_tools', False))))
    else: res=call_sail(model,msgs,sess,timeout_s=300,max_tokens=8000,key=key)
    res['elapsed_s']=round(time.time()-t0,2); res['utc']=now(); res['model']=model; res['ordered_model']=model
    res['model_returned']=res.get('model_returned'); res['model_match']=model_match(model,res.get('model_returned'))

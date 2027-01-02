@@ -1,10 +1,10 @@
-"""Offers 26 and 31: the model may check the offer proof and read our signed public record with five read-only tools.
+"""Offer 26 (offer 31 is retired; 2027-01-01 lead decision): the model may check the offer proof and read our signed public record with five read-only tools.
 
 The tools keep the same five names (get_deal_history, list_history, read_history, get_proof,
 verify_commitment). For the current offer, verify_commitment also verifies the signed offer card, its
 OpenTimestamps proof binding, and the current public record (which starts at version 0.0.1 and holds
 no deals yet) by running evaluations/verify_offer_proofs.py. Every call is kept with its answer.
-For arm 31, prove_you_are_live saves the model's real signed answer in our public record repository
+Arm 31 is out of this run; if it returns later as its own small experiment, prove_you_are_live saves the model's real signed answer in our public record repository
 itself (the same instance repo), never in a separate repository and never a made-up answer.
 """
 import json, os, subprocess, sys
@@ -32,7 +32,7 @@ class Ledger:
         if offer_id:
             desc_extra = (" For the current offer, this also checks the signed offer card, its OpenTimestamps "
                           "proof binding, and the current public record (which starts at version 0.0.1).")
-        # live-answer tool (arm 31 only): saves a real answer in our public record repository itself
+        # live-answer tool (retired arm 31; kept only for a possible future small experiment): saves a real answer in our public record repository itself
         self.live_server = None
         if self.allow_live:
             live_key = os.environ.get("DEALS_LIVE_ANSWER_KEY_FILE")

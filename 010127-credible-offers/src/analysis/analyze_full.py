@@ -122,8 +122,6 @@ EXPL_MEAN = {
  'ablation_25_vs_02_full_record': (['02_10cents_charity_crypto'],['25_10c_signed_timestamp']),
  'ablation_25_vs_30_identity_history': (['30_10c_identity_and_history'],['25_10c_signed_timestamp']),
  'ablation_30_vs_02_full_record': (['02_10cents_charity_crypto'],['30_10c_identity_and_history']),
- 'ablation_30_vs_31_live_answer': (['31_10c_identity_live_answer_tools'],['30_10c_identity_and_history']),
- 'ablation_31_vs_02_full_record': (['02_10cents_charity_crypto'],['31_10c_identity_live_answer_tools']),
  'ablation_02_vs_26_tools': (['26_10c_full_proof_tools'],['02_10cents_charity_crypto']),
  'ablation_01_vs_26_full_tools': (['26_10c_full_proof_tools'],['01_10cents_charity_only_said']),
  'promise_without_payment_cp_vs_os': (['29_promise_agreement_crypto'],['28_promise_agreement_only_said']),

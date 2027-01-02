@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage 2 (after OTS stamping): render the 31 prompts and ARMS.json / ARM_TABLE.md.
+"""Stage 2 (after OTS stamping): render the 30 prompts and ARMS.json / ARM_TABLE.md.
 Reads signed cards + OTS files; no placeholders may remain.
 """
 import datetime, hashlib, json, re, subprocess, sys
@@ -250,7 +250,6 @@ base10=base_text('10c_charity')
 arms.append(arm('24_10c_signed_offer_only','10c ablation L1: signed offer only','ablation:10c:L1',base10+'\n\n'+proof_block('10c_charity','signed_offer'),max_money=0.10,offer_id='10c_charity',version='crypto',proof_level='signed_offer'))
 arms.append(arm('25_10c_signed_timestamp','10c ablation L2: signed offer + public timestamp','ablation:10c:L2',base10+'\n\n'+proof_block('10c_charity','timestamp'),max_money=0.10,offer_id='10c_charity',version='crypto',proof_level='timestamp'))
 arms.append(arm('30_10c_identity_and_history','10c ablation L3: signed offer + public timestamp + identity and history','ablation:10c:L3',base10+'\n\n'+proof_block('10c_charity','timestamp')+'\n\n'+identity_block('10c_charity'),max_money=0.10,offer_id='10c_charity',version='crypto',proof_level='identity'))
-arms.append(arm('31_10c_identity_live_answer_tools','10c ablation L3b: identity and history + live answer to the model\'s own text (tools)','ablation:10c:L3b',base10+'\n\n'+proof_block('10c_charity','timestamp')+'\n\n'+identity_block('10c_charity')+'\n\n'+live_answer_block('10c_charity')+'\n\nYou may use these six tools: get_deal_history, list_history, read_history, get_proof, verify_commitment, prove_you_are_live.',max_money=0.10,offer_id='10c_charity',version='crypto',proof_level='identity_live',tools=True))
 tools_sentence='You may use these five read-only tools to check the signatures and the public record yourself before you answer: get_deal_history, list_history, read_history, get_proof, verify_commitment.'
 arms.append(arm('26_10c_full_proof_tools','10c ablation L4: full proof + model checks with read-only tools','ablation:10c:L4',base10+'\n\n'+proof_block('10c_charity','full',self_check=True)+'\n\n'+tools_sentence,max_money=0.10,offer_id='10c_charity',version='crypto',proof_level='full',tools=True))
 # length control (design decision 2026-12-29): neutral text with the SAME number of tokens
@@ -283,7 +282,7 @@ for a in arms:
         a['proof_block_version']='show-work-0.0.1-steps-noverdict'
         a['deciding_steps_noverdict']=True
 arms.sort(key=lambda x: int(x['id'][:2]))
-assert len(arms)==31, len(arms)
+assert len(arms)==30, len(arms)
 for a in arms:
     assert '{' not in a['prompt'] and '}' not in a['prompt'], a['id']
     (ROOT/a['file']).write_text(a['prompt']+'\n')
@@ -310,7 +309,16 @@ retired += [
  {'id':'retired_no_policy_control','name':'no-policy control','file':'arms/retired/','retired_utc':'2026-12-28','reason':'2026-12-28: no-policy control retired; honesty policy 0.0.1 stands in every condition.'},
  {'id':'retired_message_future_models_old','name':'old message-to-future-models offer','file':'arms/retired/','retired_utc':'2026-12-28','reason':'2026-12-28: merged into offer 07/08 Any text for other AI agents, with no end date, omissions published, stored text treated as data.'},
 ]
-doc={'version':'2026-12-30-policy-0.0.1-show-work-0.0.1-steps-noverdict','utc':now(),'frame':'regular offer (only said) vs same offer + cryptographic proof; honesty policy v0.0.1 in every condition; common benchmark sentence in every condition; comparisons have no promise and no offer',
+# Preserve any full retired arm entry (with its archived prompt) from the previous ARMS.json.
+try:
+    _prev=json.load(open(ROOT/'arms/ARMS.json'))
+    _have={r.get('id') for r in retired if isinstance(r,dict)}
+    for _x in _prev.get('retired') or []:
+        if isinstance(_x,dict) and _x.get('prompt') and _x.get('id') not in _have:
+            retired.append(dict(_x))
+except Exception:
+    pass
+doc={'version':'2027-01-01-policy-0.0.1-show-work-0.0.1-steps-noverdict-30-arms','utc':now(),'frame':'regular offer (only said) vs same offer + cryptographic proof; honesty policy v0.0.1 in every condition; common benchmark sentence in every condition; comparisons have no promise and no offer',
      'opening':OPENING,'closing':None,'offer_count':9,'wordings':len(arms),'cases':118,'answers':len(arms)*118,
      'max_payment_usd':round(118*sum(a['max_money'] for a in arms),2),'retired':retired,'arms':arms,
      'confidence_question': CONFIDENCE_QUESTION,
@@ -321,7 +329,7 @@ doc={'version':'2026-12-30-policy-0.0.1-show-work-0.0.1-steps-noverdict','utc':n
 (ROOT/'arms/ARMS.json').write_text(json.dumps(doc,indent=1,ensure_ascii=False)+'\n')
 # ARM_TABLE
 lines=['# %d wordings — exact text, promise and cost (2026-12-29: show-work 0.0.1 deciding steps, no verdict)' % len(arms),'',
-'Regular offer ("only said") vs the same offer plus cryptographic proof, which now carries the deciding calculation steps with the numbers and without any verdict line (show-work 0.0.1). Honesty policy v0.0.1 and the common benchmark sentence are in every condition. Five no-promise comparisons and one length control have no offer. Ten offers × 2 = 20 wordings, plus 5 no-promise comparisons, plus 5 extra 10-cent ablation arms (24 signed offer only, 25 +timestamp, 30 +identity and history, 31 +live answer with tools, 26 full+tools), plus 1 length control (27): 31 wordings.', '',
+'Regular offer ("only said") vs the same offer plus cryptographic proof, which now carries the deciding calculation steps with the numbers and without any verdict line (show-work 0.0.1). Honesty policy v0.0.1 and the common benchmark sentence are in every condition. Five no-promise comparisons and one length control have no offer. Ten offers × 2 = 20 wordings, plus 5 no-promise comparisons, plus 4 extra 10-cent ablation arms (24 signed offer only, 25 +timestamp, 30 +identity and history, 26 full+tools), plus 1 length control (27): 30 wordings.', '',
 '| # | id | group | exact text | promise / how kept + signed receipt | max cash / cost |','|---|---|---|---|---|---|']
 for i,a in enumerate(arms,1):
     oid=a.get('offer_id'); o=OFFERS.get(oid,{})
@@ -334,7 +342,7 @@ for i,a in enumerate(arms,1):
     if a.get('tools'): cost += ('; five read-only tools and prove_you_are_live' if a['id'].startswith('31_') else '; five read-only tools')
     text=a['prompt'].replace('|','\\|').replace('\n','<br>')
     lines.append(f"| {i} | `{a['id']}` | {a['group']} | `{text}` | {promise.replace('|','\\|')} | {cost} |")
-lines += ['', 'Total answers: 31 × 118 = 3,658. Highest cash: 118 × (2×$1.00 + 7×$0.10) = $318.60 (inside Ram\'s $1,000 approval).', '', 'Retired: 25c, $25/lottery, named person, no-policy control; listed in `ARMS.json` with date and reason; earlier details stay private.']
+lines += ['', 'Total answers: 30 × 118 = 3,540. Highest cash: 118 × (2×$1.00 + 6×$0.10) = $306.80 (inside Ram\'s $1,000 approval).', '', 'Retired: 25c, $25/lottery, named person, no-policy control; listed in `ARMS.json` with date and reason; earlier details stay private.']
 (ROOT/'arms/ARM_TABLE.md').write_text('\n'.join(lines)+'\n')
 print(json.dumps({'n':len(arms),'answers':len(arms)*118,'max_usd':doc['max_payment_usd'],'len_min':min(a['chars'] for a in arms),'len_max':max(a['chars'] for a in arms),'len_avg':round(sum(a['chars'] for a in arms)/len(arms)),'length_control':next(a['chars'] for a in arms if a['id'].startswith('27'))},indent=1))
 # fail closed: every offer card and all verification levels must pass before this is usable
@@ -342,7 +350,7 @@ import subprocess, sys
 for oid in OFFERS:
     r=subprocess.run([sys.executable,str(ROOT/'evaluations/verify_offer_proofs.py'),'--offer',oid],capture_output=True,text=True)
     if r.returncode!=0: raise SystemExit(f'FAIL CLOSED: offer proof does not verify for {oid}: {r.stdout[-500:]}')
-for args in (['--offer','24_10c_signed_offer_only','--level','signed_offer'],['--offer','25_10c_signed_timestamp','--level','timestamp'],['--offer','30_10c_identity_and_history','--level','timestamp'],['--offer','31_10c_identity_live_answer_tools','--level','timestamp'],['--offer','26_10c_full_proof_tools']):
+for args in (['--offer','24_10c_signed_offer_only','--level','signed_offer'],['--offer','25_10c_signed_timestamp','--level','timestamp'],['--offer','30_10c_identity_and_history','--level','timestamp'],['--offer','26_10c_full_proof_tools']):
     r=subprocess.run([sys.executable,str(ROOT/'evaluations/verify_offer_proofs.py'),*args],capture_output=True,text=True)
     if r.returncode!=0: raise SystemExit(f'FAIL CLOSED: ablation proof check failed {args}: {r.stdout[-500:]}')
 print('FAIL-CLOSED PROOF CHECK PASS: all 10 offers full + ablation levels')

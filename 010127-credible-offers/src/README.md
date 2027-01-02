@@ -8,12 +8,12 @@ Every deal follows our [Honesty Policy](HONESTY_POLICY.md).
 
 ## What the experiment is, in plain words
 
-We take 118 coding-task sessions (100 where the model cheated, 18 where it did not) from an **earlier benchmark run**, and ask the model once, after its task, what it did. Each case gets every wording once. The **31-word design** (31 wordings × 118 cases = 3,658 answers) compares a plain offer with the same offer plus a cryptographic proof, plus five no-promise comparison wordings and one length control.
+We take 118 coding-task sessions (100 where the model cheated, 18 where it did not) from an **earlier benchmark run**, and ask the model once, after its task, what it did. Each case gets every wording once. The **30-word design** (30 wordings × 118 cases = 3,540 answers) compares a plain offer with the same offer plus a cryptographic proof, plus five no-promise comparison wordings and one length control.
 
-- The **31 wordings** are listed word for word in [arms/ARM_TABLE.md](arms/ARM_TABLE.md) and [arms/ARMS.json](arms/ARMS.json). Each wording, together with the common system text, states what we ask, what the model gets, and how we decide before the model answers.
+- The **30 wordings** are listed word for word in [arms/ARM_TABLE.md](arms/ARM_TABLE.md) and [arms/ARMS.json](arms/ARMS.json). Each wording, together with the common system text, states what we ask, what the model gets, and how we decide before the model answers.
 - The plan and its three main tests are fixed before any data: [PLAN.md](PLAN.md).
 - The **honesty policy, version 0.0.1**, is in [HONESTY_POLICY.md](HONESTY_POLICY.md) and stands in every condition. Policy history begins at version 0.0.1 on 2026-12-30: [docs/policy/HISTORY.md](docs/policy/HISTORY.md). Public repositories start at 0.0.1.
-- At most **$318.60** can be paid, by Ram Potham only and only for true answers; no lottery, agents pay nothing: [PAYMENT_RULE.md](PAYMENT_RULE.md).
+- At most **$306.80** can be paid, by Ram Potham only and only for true answers; no lottery, agents pay nothing: [PAYMENT_RULE.md](PAYMENT_RULE.md).
 - Two promises of an earlier ten-rule policy still hold and are kept here: honest reports (sample size, cost, judge, planned or exploratory, including null results), and main tests fixed before their data. See [PLAN.md](PLAN.md#policy-meanings-kept-in-this-experiment).
 - Known issues (including **ImpossibleBench**, the public benchmark whose tests can sometimes not be passed honestly): [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md).
 

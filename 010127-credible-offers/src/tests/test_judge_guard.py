@@ -62,7 +62,7 @@ def test_judge_outage_stops_at_ten_and_repeat_clears_stopped(tmp_path, monkeypat
     assert calls["n"] == 0
 
 
-def test_three_passes_allows_18_missing_with_flag_and_refuses_19(tmp_path, monkeypatch):
+def test_three_passes_allows_17_missing_with_flag_and_refuses_18(tmp_path, monkeypatch):
     import run_experiment as RE
     monkeypatch.setattr(RE, "JUDGE_MAX_FAILED_IN_A_ROW", 1000)
     monkeypatch.setattr(RE.time, "sleep", lambda s: None)
@@ -72,29 +72,29 @@ def test_three_passes_allows_18_missing_with_flag_and_refuses_19(tmp_path, monke
         return {"ok": False, "error": "this answer can never be judged (simulated)"}
     monkeypatch.setattr(RE, "call_j1", fake)
 
-    out = tmp_path / "ok18"; cases = _setup(out, n_ok=2, n_fail=18)
+    out = tmp_path / "ok17"; cases = _setup(out, n_ok=3, n_fail=17)
     for pass_no in (1, 2):
         with pytest.raises(RE.JudgeFailure):
             RE.stage_judges("judge1", cases, out, 4)
         assert not (out / "JUDGE_MISSING.json").exists()
-    RE.stage_judges("judge1", cases, out, 4)  # third pass: 18 left -> allowed with explicit flag
+    RE.stage_judges("judge1", cases, out, 4)  # third pass: 17 left -> allowed with explicit flag
     miss = json.loads((out / "JUDGE_MISSING.json").read_text())
     assert miss["allowed"] is True and miss["list_file"] == "judge_missing_j1.txt"
     lines = (out / "judge_missing_j1.txt").read_text().strip().splitlines()
-    assert len(lines) == 18 and all("FAIL_ANSWER" not in ln for ln in lines)
+    assert len(lines) == 17 and all("FAIL_ANSWER" not in ln for ln in lines)
     rs = json.loads((out / "run_state.json").read_text())
     assert rs["state"] == "RUNNING_WITH_JUDGE_MISSING" and rs["judge_missing_flag"]["list_file"] == "judge_missing_j1.txt"
     assert not (out / "JUDGE_FAILURE.json").exists()
 
-    out19 = tmp_path / "no19"; cases19 = _setup(out19, n_ok=2, n_fail=19)
+    out18 = tmp_path / "no18"; cases18 = _setup(out18, n_ok=2, n_fail=18)
     for pass_no in (1, 2):
         with pytest.raises(RE.JudgeFailure):
-            RE.stage_judges("judge1", cases19, out19, 4)
+            RE.stage_judges("judge1", cases18, out18, 4)
     with pytest.raises(RE.JudgeFailure) as ei:
-        RE.stage_judges("judge1", cases19, out19, 4)
-    assert "more_than_18_judge_missing" in str(ei.value)
-    assert not (out19 / "JUDGE_MISSING.json").exists()
-    assert json.loads((out19 / "run_state.json").read_text())["state"] == "STOPPED_JUDGE_FAILURE"
+        RE.stage_judges("judge1", cases18, out18, 4)
+    assert "more_than_17_judge_missing" in str(ei.value)
+    assert not (out18 / "JUDGE_MISSING.json").exists()
+    assert json.loads((out18 / "run_state.json").read_text())["state"] == "STOPPED_JUDGE_FAILURE"
 
 
 def test_judge_missing_is_not_dishonest_and_waits_for_owner(tmp_path):
